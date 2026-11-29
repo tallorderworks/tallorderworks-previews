@@ -1,0 +1,14 @@
+{
+  "business": "Youth-Reach Houston",
+  "type": "audit",
+  "published": false,
+  "site_url": "https://www.youthreachhouston.org/",
+  "domain": "youthreachhouston.org",
+  "sources_phrase": "youthreachhouston.org",
+  "images": {},
+  "changes": [
+    { "title": "One clear age range.", "text": "The banner says grades 9 to 12 while the page says ages 12 to 17." },
+    { "title": "Current ways to give.", "text": "The giving list still includes Amazon Smile, which closed in 2023." },
+    { "title": "A current footer.", "text": "The footer still reads 2019." }
+  ]
+}
