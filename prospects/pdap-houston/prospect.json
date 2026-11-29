@@ -1,14 +1,17 @@
 {
   "business": "Palmer Drug Abuse Program Houston",
-  "type": "audit",
+  "type": "mockup",
   "published": false,
   "site_url": "https://pdaphouston.org/",
   "domain": "pdaphouston.org",
   "sources_phrase": "pdaphouston.org",
-  "images": {},
+  "images": {
+    "logo.png": "https://pdaphouston.org/wp-content/uploads/2019/09/pdap_darkblue-e1567787094140.png",
+    "teens.jpg": "https://pdaphouston.org/wp-content/uploads/2019/09/teens-home.jpg"
+  },
   "changes": [
-    { "title": "Tap to call.", "text": "Call Us Today! 281.589.4833 can't be tapped on a phone." },
-    { "title": "Show what's coming up.", "text": "The homepage events section reads There are no upcoming events." },
-    { "title": "A current footer.", "text": "The footer still reads Copyright 2020." }
+    { "title": "Tap to call.", "text": "Your main line becomes a button at the top of the screen." },
+    { "title": "Help first, giving second.", "text": "Talk to a Recovery Coach is the first button, with Donate kept close by." },
+    { "title": "Programs in one tap.", "text": "The Adolescent and Family programs each get their own card." }
   ]
 }
