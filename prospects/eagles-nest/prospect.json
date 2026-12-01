@@ -1,0 +1,30 @@
+{
+  "business": "Eagle's Nest Ministries",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://eaglesnestconroe.com/",
+  "domain": "eaglesnestconroe.com",
+  "intro": "Most people who want to give, volunteer or visit a church look it up on their phone first. Tall Order Works builds the website and the systems behind it that turn those visits into donations, volunteers and program sign ups, then keeps everything running so you never have to think about it again. We put this homepage concept together for {{BUSINESS}} using details and photos from your current site. Scroll to see the full page.",
+  "sources_phrase": "eaglesnestconroe.com",
+  "images": {
+    "logo.png": "https://eaglesnestconroe.com/wp-content/uploads/2019/09/ENM-logo-white.png",
+    "home.jpg": "https://eaglesnestconroe.com/wp-content/uploads/2019/09/soaring-box-1-01.jpg",
+    "group.jpg": "https://eaglesnestconroe.com/wp-content/uploads/2020/11/GROUP-INSIDE-scaled.jpg",
+    "jeff.jpg": "https://eaglesnestconroe.com/wp-content/uploads/2019/09/jeff-03.jpg",
+    "disciple.jpg": "https://eaglesnestconroe.com/wp-content/uploads/2019/09/disciple-01.jpg"
+  },
+  "changes": [
+    {
+      "title": "This week, not February 2021.",
+      "text": "Your homepage still lists the 15th Anniversary service from February 2021 as an upcoming event. The concept puts this week's worship, Bible study and discipleship class at the top."
+    },
+    {
+      "title": "Giving that shows the impact.",
+      "text": "Your Donate page explains what $50 to $500 covers for a man leaving prison, but it sits two clicks deep. The concept brings it onto the homepage with a Give button on every screen."
+    },
+    {
+      "title": "Call or sign up from a phone.",
+      "text": "Today (936) 703-3084 can't be tapped, and joining the Discipleship Program means filling out a contact form. The concept adds tap to call and a short sign up for Tuesday classes."
+    }
+  ]
+}

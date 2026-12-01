@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eagle's Nest Ministries | Conroe, Texas</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  html, body { margin:0; overflow-x:hidden; }
+  body { font:16px/1.6 Inter, system-ui, sans-serif; color:#26313a; background:#f7f5f0; }
+  img { max-width:100%; display:block; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 18px; }
+  h1, h2, h3 { font-family:Merriweather, Georgia, serif; margin:0; line-height:1.2; color:#17263a; }
+  header { background:#17263a; position:sticky; top:0; z-index:5; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:10px; padding-bottom:10px; }
+  header img { height:52px; width:auto; }
+  nav { display:flex; gap:22px; font-weight:500; font-size:15px; color:#dfe6ee; }
+  .hdr-btns { display:flex; gap:8px; }
+  .pill { font-weight:700; font-size:14px; padding:10px 16px; border-radius:999px; white-space:nowrap; }
+  .pill-give { background:#e0a43a; color:#17263a; }
+  .pill-call { border:2px solid #dfe6ee; color:#fff; }
+  .hero { position:relative; color:#fff; background:#17263a; overflow:hidden; }
+  .hero img.bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.38; }
+  .hero .wrap { position:relative; padding-top:76px; padding-bottom:70px; }
+  .eyebrow { display:inline-block; background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.35); font-weight:700; font-size:12px; letter-spacing:1.2px; text-transform:uppercase; padding:6px 11px; border-radius:6px; margin-bottom:16px; }
+  .hero h1 { color:#fff; font-size:clamp(32px,5.4vw,56px); max-width:780px; margin-bottom:16px; }
+  .hero p { font-size:18px; max-width:620px; margin:0 0 26px; color:#eef1f4; }
+  .ctas { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-block; text-align:center; font-weight:700; padding:15px 22px; border-radius:10px; font-size:17px; }
+  .btn-main { background:#e0a43a; color:#17263a; }
+  .btn-light { background:#fff; color:#17263a; }
+  .btn-ghost { border:2px solid #fff; color:#fff; }
+  .btn-dark { background:#17263a; color:#fff; }
+  .week { background:#fff; border-bottom:1px solid #e5e0d5; }
+  .week .wrap { display:grid; grid-template-columns:repeat(4,1fr); }
+  .week a { padding:20px 16px; border-right:1px solid #ece6da; }
+  .week a:last-child { border-right:0; }
+  .week small { display:block; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:#a86f12; }
+  .week b { display:block; font-size:17px; color:#17263a; }
+  .week span { font-size:14px; color:#5b646d; }
+  section.block { padding:58px 0; }
+  .kicker { color:#a86f12; font-weight:700; font-size:13px; letter-spacing:1.2px; text-transform:uppercase; margin-bottom:8px; }
+  .block h2 { font-size:clamp(25px,3.4vw,36px); margin-bottom:12px; }
+  .lead { max-width:680px; color:#4a545d; margin:0 0 24px; font-size:17px; }
+  .two { display:grid; grid-template-columns:1.05fr 1fr; gap:34px; align-items:center; }
+  .two img { border-radius:16px; width:100%; aspect-ratio:3/2; object-fit:cover; }
+  .stat { display:flex; gap:14px; align-items:baseline; background:#fff; border:1px solid #e5e0d5; border-radius:14px; padding:16px 18px; margin:0 0 18px; }
+  .stat b { font-family:Merriweather, Georgia, serif; font-size:30px; color:#17263a; white-space:nowrap; }
+  .stat span { color:#4a545d; font-size:15px; }
+  blockquote { margin:0 0 22px; padding:16px 20px; background:#fff; border-left:4px solid #e0a43a; border-radius:0 12px 12px 0; font-style:italic; color:#38424b; }
+  blockquote cite { display:block; margin-top:6px; font-style:normal; font-weight:700; font-size:14px; color:#17263a; }
+  .dark { background:#17263a; color:#e6ebf0; }
+  .dark h2 { color:#fff; }
+  .dark .lead { color:#c9d2db; }
+  .gifts { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:26px; }
+  .gift { background:#22344c; border-radius:14px; padding:22px; }
+  .gift b { display:block; font-family:Merriweather, Georgia, serif; font-size:30px; color:#e0a43a; margin-bottom:6px; }
+  .gift p { margin:0; color:#d3dbe3; font-size:15px; }
+  .phases { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:8px 0 26px; }
+  .phase { background:#fff; border:1px solid #e5e0d5; border-radius:14px; padding:18px; }
+  .phase small { color:#a86f12; font-weight:700; font-size:12px; letter-spacing:1px; text-transform:uppercase; }
+  .phase h3 { font-size:17px; margin:6px 0 4px; }
+  .phase p { margin:0; font-size:14px; color:#5b646d; }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .panel { background:#fff; border:1px solid #e5e0d5; border-radius:16px; padding:26px; }
+  .panel h3 { font-size:23px; margin-bottom:8px; }
+  .panel p { color:#4a545d; margin:0 0 18px; }
+  form { display:grid; gap:10px; }
+  label { font-size:14px; font-weight:700; }
+  input, select { width:100%; font:inherit; padding:11px 12px; border:1px solid #cfc8bb; border-radius:9px; background:#fff; }
+  .leader { display:grid; grid-template-columns:220px 1fr; gap:28px; align-items:center; }
+  .leader img { border-radius:50%; width:220px; height:220px; object-fit:cover; }
+  footer { background:#101b29; color:#b8c2cc; padding:42px 0 30px; font-size:15px; }
+  footer .wrap { display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:24px; }
+  footer b { color:#fff; display:block; margin-bottom:6px; }
+  footer a { color:#fff; }
+  footer img { height:56px; width:auto; margin-bottom:12px; }
+  @media (max-width:900px) {
+    nav { display:none; }
+    .two, .split, footer .wrap { grid-template-columns:1fr; }
+    .gifts, .phases { grid-template-columns:1fr 1fr; }
+    .week .wrap { grid-template-columns:1fr 1fr; }
+    .week a:nth-child(2) { border-right:0; }
+    .week a { border-bottom:1px solid #ece6da; }
+    .leader { grid-template-columns:1fr; }
+  }
+  @media (max-width:520px) {
+    header img { height:40px; }
+    .pill-call { display:none; }
+    .hero .wrap { padding-top:46px; padding-bottom:44px; }
+    .btn { width:100%; }
+    .gifts, .phases, .week .wrap { grid-template-columns:1fr; }
+    .week a { border-right:0; }
+    .leader img { width:160px; height:160px; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="img/logo.png" alt="Eagle's Nest Ministries">
+  <nav><a href="#soaring-eagles">Soaring Eagles</a><a href="#discipleship">Discipleship</a><a href="#visit">Visit</a><a href="#venue">Event space</a><a href="#contact">Contact</a></nav>
+  <div class="hdr-btns"><a class="pill pill-call" href="tel:+19367033084">(936) 703-3084</a><a class="pill pill-give" href="#give">Give</a></div>
+</div></header>
+
+<section class="hero">
+  <img class="bg" src="img/group.jpg" alt="">
+  <div class="wrap">
+    <span class="eyebrow">Conroe, Texas · Since 2006</span>
+    <h1>Hope through change, one life at a time</h1>
+    <p>A church on 16 acres in Conroe that gives men leaving prison a home, a plan and a family to come back to, with a free discipleship program open to anyone who is hurting.</p>
+    <div class="ctas">
+      <a class="btn btn-main" href="#give">Give today</a>
+      <a class="btn btn-light" href="#visit">Join us Sunday at 10am</a>
+      <a class="btn btn-ghost" href="tel:+19367033084">Tap to call</a>
+    </div>
+  </div>
+</section>
+
+<div class="week"><div class="wrap">
+  <a href="#visit"><small>Sunday</small><b>Worship Service</b><span>10:00am</span></a>
+  <a href="#discipleship"><small>Tuesday</small><b>Discipleship Class</b><span>6:30pm, dinner included</span></a>
+  <a href="#visit"><small>Wednesday</small><b>Bible Study</b><span>6:30pm</span></a>
+  <a href="#give"><small>Any day</small><b>Give or volunteer</b><span>Help a man start over</span></a>
+</div></div>
+
+<section class="block" id="soaring-eagles"><div class="wrap two">
+  <div>
+    <div class="kicker">Soaring Eagles</div>
+    <h2>A 12 month home for men coming out of prison</h2>
+    <p class="lead">Soaring Eagles is our residential reentry program. Men live on the Eagle's Nest property and get housing, support, discipleship and a path back to work and family.</p>
+    <div class="stat"><b>100 to 150</b><span>people are released from prison in Montgomery County every month.</span></div>
+    <blockquote>Eagles nest provided me with a place to live, support and inspiration to do the right thing.<cite>George Goolsby</cite></blockquote>
+    <div class="ctas"><a class="btn btn-dark" href="#give">Sponsor a man's fresh start</a></div>
+  </div>
+  <img src="img/home.jpg" alt="The Eagle's Nest residence with its wide front porch">
+</div></section>
+
+<section class="block dark" id="give"><div class="wrap">
+  <div class="kicker" style="color:#e0a43a">Where your gift goes</div>
+  <h2>Every gift goes straight to a man rebuilding his life</h2>
+  <p class="lead">Even a monthly gift of $10 to $20 makes a real difference for a man, his family and our community.</p>
+  <div class="gifts">
+    <div class="gift"><b>$50</b><p>Work boots, driver's education and license, or one week of gas.</p></div>
+    <div class="gift"><b>$75</b><p>Doctor's visits, prescription medications, or car tags.</p></div>
+    <div class="gift"><b>$100</b><p>GED testing, one week of counseling, or four weeks of groceries.</p></div>
+    <div class="gift"><b>$500</b><p>Job training and life coaching for one man.</p></div>
+  </div>
+  <div class="ctas"><a class="btn btn-main" href="#give">Give once</a><a class="btn btn-ghost" href="#give">Give monthly</a><a class="btn btn-ghost" href="#contact">Become a sponsor</a></div>
+</div></section>
+
+<section class="block" id="discipleship"><div class="wrap">
+  <div class="kicker">Free and open to anyone</div>
+  <h2>The Discipleship Program</h2>
+  <p class="lead">Twelve months, four phases of 13 weeks, built on the four parts of a person: heart, soul, mind and body. If you are lonely, weary or starting over, you are welcome here. Classes meet Tuesdays at 6:30pm and dinner is included.</p>
+  <div class="phases">
+    <div class="phase"><small>Phase 1 · Heart</small><h3>Healing the Wounded Heart</h3><p>13 weeks</p></div>
+    <div class="phase"><small>Phase 2 · Soul</small><h3>Living the Spirit Led Life</h3><p>13 weeks</p></div>
+    <div class="phase"><small>Phase 3 · Mind</small><h3>Having the Mind of Christ</h3><p>13 weeks</p></div>
+    <div class="phase"><small>Phase 4 · Body</small><h3>Becoming a Living Sacrifice</h3><p>13 weeks</p></div>
+  </div>
+  <div class="split">
+    <div class="panel">
+      <h3>Save your seat for Tuesday</h3>
+      <p>Leave your name and number and we will call you before your first class.</p>
+      <form onsubmit="return false">
+        <label for="n">Your name</label><input id="n" type="text">
+        <label for="p">Phone</label><input id="p" type="tel">
+        <a class="btn btn-dark" href="#discipleship">Sign me up</a>
+      </form>
+    </div>
+    <img src="img/disciple.jpg" alt="Two men reading the Bible together" style="border-radius:16px;width:100%;height:100%;object-fit:cover;min-height:260px">
+  </div>
+</div></section>
+
+<section class="block" style="padding-top:0" id="visit"><div class="wrap split">
+  <div class="panel">
+    <div class="kicker">Visit us</div>
+    <h3>Come as you are</h3>
+    <p>Sunday Worship Service at 10:00am and Bible Study every Wednesday at 6:30pm. We are a nondenominational church focused on individual discipleship.</p>
+    <p><b>1450 Blake Rd, Conroe, TX 77304</b></p>
+    <a class="btn btn-dark" href="#visit">Get directions</a>
+  </div>
+  <div class="panel" id="venue">
+    <div class="kicker">Event space</div>
+    <h3>Host your event at Eagle's Nest</h3>
+    <p>Lease our 12,000 square foot church: a 6,000 square foot fellowship hall with classrooms and a 6,000 square foot sanctuary that seats 200.</p>
+    <a class="btn btn-dark" href="#contact">Ask about dates</a>
+  </div>
+</div></section>
+
+<section class="block" style="background:#fff"><div class="wrap leader">
+  <img src="img/jeff.jpg" alt="Pastor Jeff Williams">
+  <div>
+    <div class="kicker">Our pastor</div>
+    <h2>Pastor Jeff Williams</h2>
+    <p class="lead">Pastor Jeff began Eagle's Nest in March 2006 as an outreach to help heal and restore those with wounded hearts. He teaches the Discipleship Program himself, with a team of volunteers beside him. His motto: "All of me, for all of Him."</p>
+    <a class="btn btn-main" href="#contact">Volunteer with us</a>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div><img src="img/logo.png" alt="Eagle's Nest Ministries"><p>Hope through change, one life at a time. A 501(c)(3) nonprofit organization.</p></div>
+  <div><b>Visit</b>1450 Blake Rd<br>Conroe, TX 77304<br>Sundays 10:00am</div>
+  <div><b>Contact</b><a href="tel:+19367033084">(936) 703-3084</a><br><a href="mailto:eaglesnestconroe@hotmail.com">eaglesnestconroe@hotmail.com</a></div>
+</div></footer>
+</body>
+</html>
