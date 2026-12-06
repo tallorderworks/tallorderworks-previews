@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MECA | Multicultural Education and Counseling through the Arts</title>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--brick:#8B2A1F;--brick-d:#6E1F16;--mustard:#E2A23B;--orange:#E07A2C;--cream:#FBF3E4;--paper:#F6EAD3;--brown:#3B2216;--ink:#2B1A10;--line:#D9C3A0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'Karla',sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;
+background-image:radial-gradient(rgba(59,34,22,.035) 1px,transparent 1px),radial-gradient(rgba(59,34,22,.025) 1px,transparent 1px);background-size:6px 6px,11px 11px;background-position:0 0,3px 5px}
+h1,h2,h3,.slab{font-family:'Zilla Slab',serif;color:var(--brown);line-height:1.15}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.btn{display:inline-block;font-family:'Karla',sans-serif;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:4px;font-size:16px;letter-spacing:.02em;border:2px solid transparent}
+.btn-brick{background:var(--brick);color:#fff}
+.btn-mustard{background:var(--mustard);color:var(--brown)}
+.btn-line{border-color:var(--brown);color:var(--brown);background:transparent}
+.btn-cream{border-color:var(--cream);color:var(--cream)}
+/* header */
+.top{background:var(--brown);color:var(--cream);font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.top a{text-decoration:none;font-weight:700;color:var(--mustard)}
+header.main{background:var(--cream);border-bottom:3px double var(--line)}
+header.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:74px;height:auto}
+.brand span{font-family:'Zilla Slab',serif;font-weight:700;font-size:15px;line-height:1.2;color:var(--brick);max-width:220px}
+nav{display:flex;gap:26px;font-weight:700;font-size:15px}
+nav a{text-decoration:none;color:var(--brown)}
+.hdr-cta{display:flex;gap:10px;align-items:center}
+.hdr-cta .btn{padding:11px 18px;font-size:15px}
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:14px;border:2px solid var(--brick);border-radius:999px;padding:6px 20px 6px 6px;margin-bottom:26px}
+.badge b{background:var(--brick);color:var(--cream);font-family:'Zilla Slab',serif;font-size:15px;border-radius:999px;padding:6px 14px;letter-spacing:.08em}
+.badge span{font-weight:700;color:var(--brick);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:58px;font-weight:700;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.hero p.lead{font-size:20px;max-width:540px;margin-bottom:30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative}
+.hero-img img{border:10px solid #fff;box-shadow:0 18px 40px rgba(59,34,22,.25);transform:rotate(1.5deg);width:100%;aspect-ratio:4/3;object-fit:cover}
+.stamp{position:absolute;left:-28px;bottom:-26px;width:132px;height:132px;border-radius:50%;background:var(--mustard);color:var(--brown);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:'Zilla Slab',serif;font-weight:700;border:4px double var(--brown);transform:rotate(-8deg)}
+.stamp small{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.stamp strong{font-size:36px;line-height:1}
+/* trust */
+.trust{background:var(--brick);color:var(--cream)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust div{padding:22px 18px;border-right:1px solid rgba(251,243,228,.25);font-size:15px}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font-family:'Zilla Slab',serif;font-size:22px;color:var(--mustard)}
+/* sections */
+section{padding:72px 0}
+.kicker{font-weight:700;color:var(--brick);letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+h2{font-size:42px;margin-bottom:18px}
+.rule{height:0;border-top:3px double var(--line);margin:0}
+/* events */
+.events .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:30px}
+.ev{background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:110px 1fr}
+.ev .date{background:var(--brown);color:var(--cream);text-align:center;padding:18px 8px;font-family:'Zilla Slab',serif}
+.ev .date small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mustard)}
+.ev .date strong{display:block;font-size:44px;line-height:1}
+.ev .body{padding:20px 22px}
+.ev h3{font-size:24px;margin-bottom:6px}
+.ev .meta{font-weight:700;color:var(--brick);font-size:14px;margin-bottom:8px}
+.ev p{font-size:15.5px}
+.free{display:inline-block;background:var(--mustard);color:var(--brown);font-weight:700;font-size:12px;letter-spacing:.1em;padding:3px 10px;margin-top:10px;text-transform:uppercase}
+/* programs menu board */
+.programs{background:var(--paper)}
+.programs .wrap{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;align-items:start}
+.programs .side img{border:10px solid #fff;box-shadow:0 14px 30px rgba(59,34,22,.2);transform:rotate(-1.5deg);margin-top:20px}
+.board{border:3px double var(--brown);background:var(--cream);padding:10px 30px}
+.item{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item h3{font-size:24px}
+.item p{font-size:15.5px;margin-top:4px}
+.item a{font-weight:700;color:var(--brick);text-decoration:none;white-space:nowrap;border-bottom:2px solid var(--mustard)}
+/* gallery */
+.strip{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.strip img{width:100%;height:300px;object-fit:cover;border:8px solid #fff;box-shadow:0 8px 20px rgba(59,34,22,.15)}
+/* story */
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story p{margin-bottom:16px}
+.timeline{list-style:none;border-left:3px solid var(--brick);padding-left:24px;margin-top:10px}
+.timeline li{position:relative;margin-bottom:18px}
+.timeline li:before{content:'';position:absolute;left:-33px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--mustard);border:3px solid var(--brick)}
+.timeline b{font-family:'Zilla Slab',serif;font-size:22px;color:var(--brick);display:block}
+/* quotes */
+.quotes{background:var(--brown);color:var(--cream)}
+.quotes h2{color:var(--cream)}
+.qgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:24px}
+blockquote{border:2px solid rgba(226,162,59,.6);padding:28px 30px;position:relative}
+blockquote:before{content:'\201C';font-family:'Zilla Slab',serif;font-size:90px;color:var(--mustard);position:absolute;top:-18px;left:18px;line-height:1}
+blockquote p{font-family:'Zilla Slab',serif;font-size:24px;line-height:1.35;margin-top:22px}
+blockquote cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--mustard);font-weight:700;letter-spacing:.04em}
+.qnote{margin-top:20px;font-size:14px;opacity:.8}
+/* give band */
+.give{background:var(--mustard);padding:56px 0}
+.give .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.give h2{margin:0;font-size:38px}
+.give p{max-width:560px;margin-top:8px}
+.give .ctas{display:flex;gap:12px;flex-wrap:wrap}
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.campus{border-top:3px double var(--line);padding:18px 0}
+.campus h3{font-size:22px}
+.phone{font-family:'Zilla Slab',serif;font-size:32px;font-weight:700;color:var(--brick);text-decoration:none}
+form{background:#fff;border:1px solid var(--line);padding:30px}
+form h3{font-size:26px;margin-bottom:6px}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px;border:1px solid var(--line);background:var(--cream);border-radius:3px}
+form .btn{margin-top:18px;width:100%;text-align:center;cursor:pointer}
+footer{background:var(--ink);color:#E9DCC5;padding:48px 0 30px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+footer h4{font-family:'Zilla Slab',serif;color:var(--mustard);font-size:18px;margin-bottom:10px}
+footer a{text-decoration:none}
+footer .fine{grid-column:1/-1;border-top:1px solid rgba(233,220,197,.2);padding-top:18px;font-size:13px;opacity:.75}
+.callbar{display:none}
+@media (max-width:900px){
+ nav{display:none}
+ .hdr-cta .btn-line{display:none}
+ .brand span{display:none}
+ .brand img{width:62px}
+ .hero{padding:34px 0 50px}
+ .hero .wrap,.programs .wrap,.story .wrap,.visit .wrap{grid-template-columns:1fr;gap:34px}
+ .hero h1{font-size:38px}
+ .hero p.lead{font-size:18px}
+ .stamp{width:104px;height:104px;left:auto;right:6px;bottom:-30px}
+ .stamp strong{font-size:28px}
+ .trust .wrap{grid-template-columns:1fr 1fr}
+ .trust div{border-right:0;border-bottom:1px solid rgba(251,243,228,.25);padding:16px 10px}
+ section{padding:52px 0}
+ h2{font-size:32px}
+ .events .grid,.qgrid{grid-template-columns:1fr}
+ .ev{grid-template-columns:84px 1fr}
+ .ev .date strong{font-size:34px}
+ .board{padding:4px 18px}
+ .item{grid-template-columns:1fr;gap:8px}
+ .strip{grid-template-columns:1fr 1fr}
+ .strip img{height:170px}
+ .strip img:first-child{grid-column:1/-1;height:230px}
+ blockquote p{font-size:20px}
+ .give h2{font-size:30px}
+ footer .wrap{grid-template-columns:1fr;gap:24px}
+ body{padding-bottom:64px}
+ .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20}
+ .callbar a{text-align:center;padding:16px 8px;font-weight:700;text-decoration:none}
+ .callbar .c{background:var(--brown);color:var(--cream)}
+ .callbar .d{background:var(--brick);color:#fff}
+ .wrap{padding:0 18px}
+ .top .wrap{justify-content:center}
+ .top .hours{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+ <span class="hours">Open to the public Monday to Friday, 10:00 AM to 7:00 PM</span>
+ <span>Call <a href="tel:+17138029370">713-802-9370</a></span>
+</div></div>
+
+<header class="main"><div class="wrap">
+ <a class="brand" href="#"><img src="img/logo.png" alt="MECA logo"><span>Multicultural Education and Counseling through the Arts</span></a>
+ <nav><a href="#programs">Programs</a><a href="#events">Events</a><a href="#story">Our story</a><a href="#visit">Visit</a></nav>
+ <div class="hdr-cta"><a class="btn btn-line" href="#events">Event tickets</a><a class="btn btn-brick" href="#give">Donate</a></div>
+</div></header>
+
+<section class="hero" style="padding-top:56px"><div class="wrap">
+ <div>
+  <div class="badge"><b>SINCE 1977</b><span>Old Sixth Ward, Houston</span></div>
+  <h1>Creating a brighter future for Houston <em>since 1977.</em></h1>
+  <p class="lead">Ballet Folklórico, mariachi, visual arts, tutoring and counseling for Houston families, at the historic Dow School and the TBH Center in the East End.</p>
+  <div class="ctas"><a class="btn btn-brick" href="#programs">Find a program</a><a class="btn btn-mustard" href="#give">Give to MECA</a></div>
+ </div>
+ <div class="hero-img">
+  <img src="img/dancers.jpg" alt="MECA Ballet Folklórico dancers on stage">
+  <div class="stamp"><small>Est.</small><strong>1977</strong><small>Houston</small></div>
+ </div>
+</div></section>
+
+<div class="trust"><div class="wrap">
+ <div><b>Since 1977</b>Serving Houston families for nearly five decades</div>
+ <div><b>Historic Dow School</b>Listed on the National Register of Historic Places</div>
+ <div><b>American Masterpieces</b>Our advanced Mariachi ensemble, named by the National Endowment for the Arts</div>
+ <div><b>4.8 on Google</b>From 93 reviews of MECA</div>
+</div></div>
+
+<section class="events" id="events"><div class="wrap">
+ <p class="kicker">This month at MECA</p>
+ <h2>Come celebrate with us</h2>
+ <p>Both events are free and open to the whole community.</p>
+ <div class="grid">
+  <div class="ev">
+   <div class="date"><small>Dec</small><strong>12</strong><small>Sat</small></div>
+   <div class="body">
+    <h3>Fiesta Guadalupana</h3>
+    <div class="meta">6:30 PM · MECA, 1900 Kane Street</div>
+    <p>A community celebration honoring la Virgen de Guadalupe, with a serenade and dance performances by MECA's Ballet Folklórico, and the homecoming of MECA's Virgen de Guadalupe sculpture. Hot chocolate and pan dulce provided.</p>
+    <span class="free">Free</span>
+   </div>
+  </div>
+  <div class="ev">
+   <div class="date"><small>Dec</small><strong>16</strong><small>Wed</small></div>
+   <div class="body">
+    <h3>Posada</h3>
+    <div class="meta">6:30 PM · Starts and ends at MECA</div>
+    <p>Our community reenacts Mary and Joseph's journey, visiting neighbors in the Old Sixth Ward to ask for shelter. The evening ends at MECA with songs, piñata and sweet treats.</p>
+    <span class="free">Free · No RSVP needed</span>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<div class="rule"></div>
+
+<section class="programs" id="programs"><div class="wrap">
+ <div class="side">
+  <p class="kicker">Programs</p>
+  <h2>Arts and support for every age</h2>
+  <p>MECA serves Houston's under served and under represented families through arts and cultural programming, academic excellence, support services and community building.</p>
+  <img src="img/campers.jpg" alt="MECA students and staff on the steps of the Dow School">
+ </div>
+ <div class="board">
+  <div class="item"><div><h3>Out of School Time Program</h3><p>Music, dance and visual arts classes after school at the Dow School and the TBH Center, with workshops led by master artists. Enrolled students also get free tutoring and counseling.</p></div><a href="#visit">Book a registration visit</a></div>
+  <div class="item"><div><h3>Sunburst Summer Arts Camp</h3><p>A summer of arts for students entering kinder through 8th grade, ages 5 to 14, with weekly fees on a sliding scale.</p></div><a href="#visit">Get camp updates</a></div>
+  <div class="item"><div><h3>In School Program</h3><p>Arts instructors, tutors and cultural experts in Houston area schools that lack arts funding, today serving about 180 students in six HISD schools.</p></div><a href="#visit">Bring MECA to a school</a></div>
+  <div class="item"><div><h3>Workshops</h3><p>Hands on workshops for the community, from the Virgen de Guadalupe workshop to the Cactus Water Fountain workshop.</p></div><a href="#events">See what's next</a></div>
+  <div class="item"><div><h3>Support Services</h3><p>Free social support services, such as tutoring and counseling, for students enrolled in the Out of School Time Program.</p></div><a href="#visit">Ask about support</a></div>
+ </div>
+</div></section>
+
+<section style="padding-top:60px;padding-bottom:20px"><div class="wrap">
+ <div class="strip">
+  <img src="img/festival.jpg" alt="A MECA festival in the Old Sixth Ward with the downtown skyline behind">
+  <img src="img/pinata.jpg" alt="Children around a giant piñata on the MECA stage">
+  <img src="img/virgen.jpg" alt="MECA's Virgen de Guadalupe sculpture">
+ </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap">
+ <div>
+  <p class="kicker">Our story</p>
+  <h2>Born from a neighborhood festival</h2>
+  <p>MECA grew out of the St. Joseph Fun 'n Food Fest, the first citywide celebration of the cultural groups of inner city Houston. Father Sam Rosales of St. Joseph's Catholic Church asked Alice E. Valdez to build on that spirit with arts for the city's youth and families. She founded MECA and led it as executive director.</p>
+  <p>Today the historic Dow School is a cultural hub for the community, and the work to restore it continues.</p>
+  <img src="img/students.jpg" alt="MECA students gathered on the steps of the Dow School" style="border:10px solid #fff;box-shadow:0 14px 30px rgba(59,34,22,.2);margin-top:10px">
+ </div>
+ <ol class="timeline">
+  <li><b>1977</b>MECA begins, growing out of the St. Joseph Fun 'n Food Fest in the Old Sixth Ward.</li>
+  <li><b>1979</b>Incorporated as a nonprofit organization.</li>
+  <li><b>1993</b>MECA moves into the historic Dow School at 1900 Kane Street.</li>
+  <li><b>2008</b>Rehabilitation of the Dow School begins, most recently a full roof replacement and restored exterior.</li>
+  <li><b>Next</b>Turning the cafetorium into a 185 seat theater and adding an elevator so every family can reach every floor.</li>
+ </ol>
+</div></section>
+
+<section class="quotes"><div class="wrap">
+ <p class="kicker" style="color:var(--mustard)">What families say</p>
+ <h2>From our Google reviews</h2>
+ <div class="qgrid">
+  <blockquote><p>Great, cool place with an education mission and a service to the community.</p><cite>Carlos Ramirez, Google review</cite></blockquote>
+  <blockquote><p>MECA has the most ofrendas on display in the Houston area.</p><cite>Rebecca Ashworth, Google review</cite></blockquote>
+ </div>
+ <p class="qnote">4.8 stars from 93 reviews on Google.</p>
+</div></section>
+
+<section class="give" id="give"><div class="wrap">
+ <div>
+  <h2>Keep the music playing</h2>
+  <p>Every dollar supports the healthy development of under served youth and adults through the arts. MECA is a 501(c)(3) nonprofit, so your gift is tax deductible.</p>
+ </div>
+ <div class="ctas"><a class="btn btn-brick" href="#give">Donate now</a><a class="btn btn-line" href="#visit">Volunteer</a><a class="btn btn-line" href="#visit">Join El Sol newsletter</a></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <div>
+  <p class="kicker">Visit and contact</p>
+  <h2>Come see us</h2>
+  <p>MECA is open to the public Monday to Friday, 10:00 AM to 7:00 PM.</p>
+  <p style="margin:16px 0 22px"><a class="phone" href="tel:+17138029370">713-802-9370</a><br><a href="mailto:info@meca-houston.org">info@meca-houston.org</a></p>
+  <div class="campus"><h3>MECA at the Dow School</h3><p>1900 Kane Street, Houston, TX 77007</p></div>
+  <div class="campus"><h3>MECA at the TBH Center</h3><p>333 S Jensen Drive, Houston (East End)</p></div>
+ </div>
+ <form onsubmit="return false">
+  <h3>Ask about a program</h3>
+  <p>Tell us what you're interested in and we'll call you back to set up a registration visit.</p>
+  <label for="n">Parent or guardian name</label><input id="n" type="text">
+  <label for="p">Phone</label><input id="p" type="tel">
+  <label for="e">Email</label><input id="e" type="email">
+  <label for="g">Program</label>
+  <select id="g"><option>Out of School Time Program</option><option>Sunburst Summer Arts Camp</option><option>In School Program</option><option>Workshops</option><option>Volunteering</option></select>
+  <button class="btn btn-brick" type="submit">Send</button>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><h4>MECA</h4><p>Multicultural Education and Counseling through the Arts. Creating a brighter future for Houston since 1977.</p></div>
+ <div><h4>Visit</h4><p>Dow School, 1900 Kane St<br>Houston, TX 77007<br>Monday to Friday, 10:00 AM to 7:00 PM</p></div>
+ <div><h4>Contact</h4><p><a href="tel:+17138029370">713-802-9370</a><br><a href="mailto:info@meca-houston.org">info@meca-houston.org</a></p></div>
+ <div class="fine">© MECA. A 501(c)(3) nonprofit organization.</div>
+</div></footer>
+
+<div class="callbar"><a class="c" href="tel:+17138029370">Call MECA</a><a class="d" href="#give">Donate</a></div>
+</body>
+</html>

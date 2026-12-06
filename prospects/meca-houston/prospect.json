@@ -1,0 +1,31 @@
+{
+  "business": "MECA",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://www.meca-houston.org/",
+  "domain": "meca-houston.org",
+  "sources_phrase": "meca-houston.org",
+  "images": {
+    "logo.png": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/meca-logo_orig.png",
+    "dancers.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/editor/ddlm-festival-2020-12.jpg",
+    "campers.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/317623288-523030729863425-2592205971962487109-n_orig.jpg",
+    "students.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/mecastudent-picture_orig.jpg",
+    "festival.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/img-6192_orig.jpeg",
+    "pinata.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/img-5414-2_orig.jpg",
+    "virgen.jpg": "https://www.meca-houston.org/uploads/1/1/0/5/11058466/virgen_orig.jpg"
+  },
+  "changes": [
+    {
+      "title": "A clear next step for every program.",
+      "text": "Today a parent has to find the right page, print the registration packet and book an appointment to learn about the after school program or Sunburst camp. The concept lists each program on the homepage with one button to book a registration appointment or ask a question."
+    },
+    {
+      "title": "Tickets and giving in one place.",
+      "text": "Event tickets and donations live on Salesforce and the festival on a separate Canva site, and the homepage shows events as flyer images. The concept puts this month's events in plain text with Donate and Tickets buttons on every screen."
+    },
+    {
+      "title": "Call from any phone.",
+      "text": "Your main number, 713-802-9370, can't be tapped on a phone today. The concept adds tap to call in the header and in the visit section, next to your hours at the Dow School."
+    }
+  ]
+}
