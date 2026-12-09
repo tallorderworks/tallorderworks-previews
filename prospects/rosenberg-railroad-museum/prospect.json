@@ -1,9 +1,17 @@
 {
   "business": "Rosenberg Railroad Museum",
-  "type": "audit",
+  "type": "mockup",
   "published": false,
   "site_url": "https://www.rosenbergrrmuseum.org/",
   "domain": "rosenbergrrmuseum.org",
   "sources_phrase": "rosenbergrrmuseum.org",
-  "images": {}
+  "images": {
+    "logo.png": "https://fea240c6d95681ddfcc0.cdn6.editmysite.com/uploads/b/fea240c6d95681ddfcc08f6256098aa8deca117a649614f82bb6f05c7a7498f3/Logo%20with%20gold%20TM_1689796012.png?width=800&optimize=medium",
+    "events.jpg": "https://fea240c6d95681ddfcc0.cdn6.editmysite.com/uploads/b/fea240c6d95681ddfcc08f6256098aa8deca117a649614f82bb6f05c7a7498f3/2026-11-10_12-10-33_1794334281.jpg?width=1200&optimize=medium"
+  },
+  "changes": [
+    { "title": "Tap to call.", "text": "Your main line becomes a button at the top of the screen." },
+    { "title": "December up front.", "text": "Breakfast with Santa and the other holiday events sit right under the headline." },
+    { "title": "Plan your visit in one tap.", "text": "Hours, tours and group bookings are one button away." }
+  ]
 }
