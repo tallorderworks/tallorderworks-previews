@@ -1,11 +1,12 @@
 {
   "slug": "rosenberg-railroad-museum",
-  "type": "audit",
-  "rendered_at": "2026-11-23T22:57:52Z",
-  "source_commit": "d92dd662c02edbc9d240ea8f687477b6cdb95783",
+  "type": "mockup",
+  "rendered_at": "2026-12-09T22:50:36Z",
+  "source_commit": "4f6e9185b1b02d83e57fee4d7eded5b370193df2",
   "image_errors": [],
   "broken_images_in_mockup": [],
   "phone_horizontal_scroll": false,
   "copy_warnings": [],
-  "errors": []
+  "errors": [],
+  "preview_url": "https://preview.tallorderworks.com/rosenberg-railroad-museum/"
 }
