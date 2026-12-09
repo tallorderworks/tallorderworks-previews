@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VN TeamWork | Houston</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  html, body { margin:0; overflow-x:hidden; }
+  body { font-family:'Figtree', sans-serif; font-size:17px; line-height:1.6; color:#1c2533; background:#fff; }
+  h1, h2, h3, .btn, .stat b { font-family:'Plus Jakarta Sans', sans-serif; }
+  h1, h2, h3 { margin:0; line-height:1.15; color:#14306b; }
+  img { max-width:100%; display:block; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 22px; }
+  header { border-bottom:1px solid #e6ebf3; background:#fff; position:sticky; top:0; z-index:5; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:12px; padding-bottom:12px; }
+  .logo { height:42px; width:auto; max-width:62vw; object-fit:contain; object-position:left; }
+  nav { display:flex; gap:24px; font-weight:600; font-size:15px; color:#3b4659; }
+  .call { background:#14306b; color:#fff; font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:14px; padding:10px 16px; border-radius:999px; white-space:nowrap; }
+  .hero { background:#f3f6fb; }
+  .hero .wrap { display:grid; grid-template-columns:1.05fr 1fr; gap:44px; align-items:center; padding-top:56px; padding-bottom:56px; }
+  .kicker { font-weight:600; color:#c8272e; font-size:14px; letter-spacing:1px; text-transform:uppercase; margin-bottom:12px; }
+  .hero h1 { font-size:clamp(32px,4.6vw,52px); font-weight:800; margin-bottom:16px; }
+  .hero p { margin:0 0 26px; color:#3b4659; font-size:18px; max-width:540px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; font-weight:700; padding:15px 22px; border-radius:12px; font-size:16px; text-align:center; }
+  .btn-main { background:#c8272e; color:#fff; }
+  .btn-line { border:2px solid #14306b; color:#14306b; background:#fff; }
+  .hero img { width:100%; border-radius:18px; aspect-ratio:4/3; object-fit:cover; box-shadow:0 20px 40px rgba(20,48,107,.15); }
+  .stats { border-bottom:1px solid #e6ebf3; }
+  .stats .wrap { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; padding-top:28px; padding-bottom:28px; }
+  .stat b { display:block; font-size:26px; color:#14306b; }
+  .stat span { color:#5b6577; font-size:15px; }
+  section.svc { padding:64px 0 30px; }
+  .head { max-width:640px; margin-bottom:30px; }
+  .head h2 { font-size:clamp(28px,3.4vw,38px); margin-bottom:10px; }
+  .head p { margin:0; color:#5b6577; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .card { border:1px solid #e6ebf3; border-radius:16px; padding:24px; background:#fff; }
+  .card .tag { display:inline-block; background:#eaf0fb; color:#14306b; font-weight:600; font-size:13px; padding:4px 10px; border-radius:999px; margin-bottom:12px; }
+  .card h3 { font-size:20px; margin-bottom:8px; }
+  .card p { margin:0 0 12px; color:#4a5466; font-size:16px; }
+  .card a { color:#c8272e; font-weight:600; font-size:15px; }
+  .split { padding:50px 0; }
+  .split .wrap { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .split img { border-radius:18px; width:100%; aspect-ratio:3/2; object-fit:cover; }
+  .split h2 { font-size:clamp(26px,3vw,34px); margin-bottom:12px; }
+  .split p { color:#4a5466; margin:0 0 18px; }
+  .help { background:#14306b; color:#fff; padding:56px 0; }
+  .help .wrap { display:grid; grid-template-columns:1.2fr 1fr; gap:36px; align-items:center; }
+  .help h2 { color:#fff; font-size:clamp(26px,3vw,36px); margin-bottom:12px; }
+  .help p { color:#d6def0; margin:0 0 20px; }
+  .steps { list-style:none; padding:0; margin:0; }
+  .steps li { background:rgba(255,255,255,.08); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .steps b { color:#fff; font-family:'Plus Jakarta Sans', sans-serif; }
+  .help .btn-main { background:#fff; color:#14306b; }
+  footer { background:#0f2452; color:#c9d2e6; padding:34px 0; font-size:15px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:14px 40px; justify-content:space-between; }
+  footer b { color:#fff; font-family:'Plus Jakarta Sans', sans-serif; }
+  @media (max-width:900px) {
+    nav { display:none; }
+    .hero .wrap, .split .wrap, .help .wrap { grid-template-columns:1fr; gap:26px; padding-top:32px; }
+    .hero .wrap { padding-bottom:36px; }
+    .stats .wrap { grid-template-columns:repeat(2,1fr); }
+    .grid { grid-template-columns:1fr; }
+    .btn { width:100%; }
+    section.svc { padding-top:44px; }
+    .split .wrap img { order:-1; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img class="logo" src="img/logo.jpg" alt="VN TeamWork">
+  <nav><a href="#services">Services</a><a href="#trainings">Trainings</a><a href="#housing">Housing</a><a href="#volunteer">Volunteer</a></nav>
+  <a class="call" href="tel:+12814958936">Call 281-495-8936</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="kicker">Serving Houston since 1996</div>
+    <h1>Free help with taxes, health coverage and the next step for your family</h1>
+    <p>VN TeamWork helps low income and underserved Houstonians, with services in Vietnamese and English, from free tax preparation to affordable housing.</p>
+    <div class="btns">
+      <a class="btn btn-main" href="tel:+12814958936">Call to get help</a>
+      <a class="btn btn-line" href="#volunteer">Volunteer with us</a>
+    </div>
+  </div>
+  <img src="img/team.jpg" alt="VN TeamWork volunteers at a Lunch for the Homeless event">
+</div></section>
+
+<section class="stats"><div class="wrap">
+  <div class="stat"><b>1996</b><span>Founded in Houston</span></div>
+  <div class="stat"><b>3,000+</b><span>Taxpayers helped free each year</span></div>
+  <div class="stat"><b>90+</b><span>VITA volunteers each season</span></div>
+  <div class="stat"><b>3</b><span>Golden Bamboo Village communities</span></div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="head">
+    <h2>How we can help</h2>
+    <p>Pick what you need. Call us and a bilingual staff member will walk you through the next step.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><span class="tag">Free</span><h3>Tax preparation (VITA)</h3><p>Free federal tax filing for low income, elderly, disabled and non English speaking taxpayers, with the IRS VITA program since 1996.</p><a href="#">About VITA</a></div>
+    <div class="card"><span class="tag">Health</span><h3>Health coverage sign ups</h3><p>Help applying for CHIP, Children's Medicaid, WIC, SNAP and the Harris Health Gold Card, plus mammogram screenings.</p><a href="#">See health programs</a></div>
+    <div class="card"><span class="tag">Legal</span><h3>Legal clinic</h3><p>Free legal help for community members through our Legal Clinic.</p><a href="#">Legal Clinic details</a></div>
+  </div>
+</div></section>
+
+<section class="split" id="trainings"><div class="wrap">
+  <div>
+    <h2>Bilingual classes that open doors</h2>
+    <p>English as a Second Language, computer training, CPR and First Aid, and child care training, taught in a way that works for people still learning English.</p>
+    <a class="btn btn-line" href="#">See class schedule</a>
+  </div>
+  <img src="img/cpr.jpg" alt="A CPR and First Aid class at VN TeamWork">
+</div></section>
+
+<section class="split" id="housing" style="background:#f3f6fb"><div class="wrap">
+  <img src="img/vita.jpg" alt="VITA volunteers helping a taxpayer">
+  <div>
+    <h2>Safe, affordable homes</h2>
+    <p>Our Affordable Housing Program runs Golden Bamboo Village I, II and III, providing safe, decent and affordable housing for low income families.</p>
+    <a class="btn btn-line" href="#">Affordable housing</a>
+  </div>
+</div></section>
+
+<section class="help" id="volunteer"><div class="wrap">
+  <div>
+    <h2>Volunteer for tax season</h2>
+    <p>Every year more than 90 VN TeamWork volunteers help over 3,000 neighbors file their taxes for free. No tax background needed: we train you.</p>
+    <a class="btn btn-main" href="#">Sign up to volunteer</a>
+  </div>
+  <ul class="steps">
+    <li><b>1. Register</b><br>Sign up as a new or returning VITA volunteer.</li>
+    <li><b>2. Train</b><br>New volunteer training begins January 2, 2027.</li>
+    <li><b>3. Help neighbors</b><br>Serve at a VITA site during tax season.</li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b>VN TeamWork</b><br>11210 Bellaire Blvd, Suite 118<br>Houston, Texas 77072</div>
+  <div><b>Call</b><br><a href="tel:+12814958936">281-495-8936</a><br>Fax 281-495-8938</div>
+  <div><b>A 501(c)(3) nonprofit</b><br>Community based since 1996</div>
+</div></footer>
+</body>
+</html>

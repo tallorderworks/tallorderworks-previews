@@ -1,0 +1,19 @@
+{
+  "business": "VN TeamWork",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://vnteamwork.org/",
+  "domain": "vnteamwork.org",
+  "sources_phrase": "vnteamwork.org",
+  "images": {
+    "logo.jpg": "https://vnteamwork.org/wp-content/themes/karma/images/Letterhead-VNTW-forWebsite.jpg",
+    "team.jpg": "https://vnteamwork.org/wp-content/gallery/Lunch%20for%20the%20Homeless/29.jpg",
+    "vita.jpg": "https://vnteamwork.org/wp-content/gallery/Vita%20-%20VN%20Teamwork/30.jpg",
+    "cpr.jpg": "https://vnteamwork.org/wp-content/gallery/Training%20Programs%20-%20CPR%20%26%20First%20Aid/29.jpg"
+  },
+  "changes": [
+    { "title": "Built for phones.", "text": "Your current site has no mobile layout, so it opens as a tiny desktop page. The concept reads clearly at any size." },
+    { "title": "Help in one tap.", "text": "281-495-8936 becomes a tap to call button, and each service, from free tax help to CHIP and Medicaid sign ups, gets its own card." },
+    { "title": "Current news up front.", "text": "The homepage still invites golfers to the November 9 Golf Classic. The concept leads with what families and volunteers can do now." }
+  ]
+}
