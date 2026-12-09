@@ -17,7 +17,7 @@
   .wrap { max-width:1160px; margin:0 auto; padding:0 22px; }
   header { border-bottom:1px solid #e6ebf3; background:#fff; position:sticky; top:0; z-index:5; }
   header .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:12px; padding-bottom:12px; }
-  .logo { height:42px; width:auto; max-width:62vw; object-fit:contain; object-position:left; }
+  .logo { height:42px; width:auto; max-width:62vw; min-width:0; flex:0 1 auto; object-fit:contain; object-position:left; }
   nav { display:flex; gap:24px; font-weight:600; font-size:15px; color:#3b4659; }
   .call { background:#14306b; color:#fff; font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:14px; padding:10px 16px; border-radius:999px; white-space:nowrap; }
   .hero { background:#f3f6fb; }
@@ -70,13 +70,19 @@
     section.svc { padding-top:44px; }
     .split .wrap img { order:-1; }
   }
+  @media (max-width:520px) {
+    .num { display:none; }
+    .logo { height:30px; max-width:60vw; }
+    header .wrap { gap:10px; }
+    .call { padding:9px 16px; }
+  }
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <img class="logo" src="img/logo.jpg" alt="VN TeamWork">
   <nav><a href="#services">Services</a><a href="#trainings">Trainings</a><a href="#tax">Free tax help</a><a href="#volunteer">Volunteer</a></nav>
-  <a class="call" href="tel:+12814958936">Call 281-495-8936</a>
+  <a class="call" href="tel:+12814958936">Call<span class="num"> 281-495-8936</span></a>
 </div></header>
 
 <section class="hero"><div class="wrap">
