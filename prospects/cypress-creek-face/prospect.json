@@ -1,0 +1,26 @@
+{
+  "business": "Cypress Creek FACE",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://cypresscreekface.org/",
+  "domain": "cypresscreekface.org",
+  "sources_phrase": "cypresscreekface.org",
+  "images": {
+    "logo.png": "https://cypresscreekface.org/wp-content/uploads/2026/09/cypress-creek-face-30th-anniversary-logo.png",
+    "take6.webp": "https://cypresscreekface.org/wp-content/uploads/2026/12/take-6-.webp"
+  },
+  "changes": [
+    {
+      "title": "Tickets and a call button first.",
+      "text": "The concept opens with a See shows button and a tap to call box office line."
+    },
+    {
+      "title": "The next show, not last month's.",
+      "text": "Take 6 on January 23 leads, instead of a past show and a June 15 ticket date."
+    },
+    {
+      "title": "Family programs up front.",
+      "text": "The Children's Series and strings camps get their own row on the homepage."
+    }
+  ]
+}

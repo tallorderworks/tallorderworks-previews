@@ -1,0 +1,39 @@
+{
+  "business": "U.S. Canvas & Awning Corp.",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://www.uscanvasawning.com/",
+  "domain": "uscanvasawning.com",
+  "sources_phrase": "uscanvasawning.com",
+  "images": {
+    "hero.jpg": "https://static.wixstatic.com/media/0ddaf3_131f634daaa14fe29f994a4559d678ee~mv2.jpg/v1/fit/w_1800,h_1800,q_85/hero.jpg",
+    "storefront.jpg": "https://static.wixstatic.com/media/0ddaf3_33c56fa0fc2141ed9c2c3508b09b1a2d~mv2.jpg/v1/fit/w_1800,h_1800,q_85/storefront.jpg",
+    "retractable.jpg": "https://static.wixstatic.com/media/0ddaf3_36ffdd48034d4067b96f17c678c0294b~mv2.jpg/v1/fit/w_1800,h_1800,q_85/retractable.jpg",
+    "cabanas.jpg": "https://static.wixstatic.com/media/0ddaf3_0ef33aed7ad84c33a82193b2a844beef~mv2.jpg/v1/fit/w_1800,h_1800,q_85/cabanas.jpg",
+    "sails.jpg": "https://static.wixstatic.com/media/0ddaf3_34854a4c0d1646e3b5e37804b7142528~mv2.jpg/v1/fit/w_1800,h_1800,q_85/sails.jpg",
+    "carport.jpg": "https://static.wixstatic.com/media/0ddaf3_383a01a4facc4224988a0fa023164c93~mv2.jpg/v1/fit/w_1800,h_1800,q_85/carport.jpg",
+    "pergola.jpg": "https://static.wixstatic.com/media/0ddaf3_1997e9bb3df545d4b0e45c1e729aae69~mv2.jpg/v1/fit/w_1800,h_1800,q_85/pergola.jpg",
+    "pool-awning.jpg": "https://static.wixstatic.com/media/0ddaf3_4601004882434915a26398deb538def7~mv2.jpg/v1/fit/w_1800,h_1800,q_85/pool-awning.jpg",
+    "granduca.jpg": "https://static.wixstatic.com/media/0ddaf3_29572c8fc6774e7989e130fbcf054313~mv2.jpg/v1/fit/w_1800,h_1800,q_85/granduca.jpg",
+    "bakery.jpg": "https://static.wixstatic.com/media/0ddaf3_02bdfa9631af4192ae180ab8e04ade96~mv2.jpg/v1/fit/w_1800,h_1800,q_85/bakery.jpg",
+    "walkway.jpg": "https://static.wixstatic.com/media/0ddaf3_053eb1624e4e43cbb405c8423a386223~mv2.jpg/v1/fit/w_1800,h_1800,q_85/walkway.jpg",
+    "patio.jpg": "https://static.wixstatic.com/media/0ddaf3_00c46241fd9c479c9f35955aa0bb489f~mv2.jpg/v1/fit/w_1800,h_1800,q_85/patio.jpg",
+    "canopy.jpg": "https://static.wixstatic.com/media/0ddaf3_022cee856e444773bbbe5d1721361e68~mv2.jpg/v1/fit/w_1800,h_1800,q_85/canopy.jpg",
+    "shade.jpg": "https://static.wixstatic.com/media/0ddaf3_2315760efaf841789f5ee1b199445302~mv2.jpg/v1/fit/w_1800,h_1800,q_85/shade.jpg",
+    "logo.png": "https://static.wixstatic.com/media/0ddaf3_ed55492459c144038d223e871e3488cd~mv2.png"
+  },
+  "changes": [
+    {
+      "title": "Ask for an estimate right from the homepage.",
+      "text": "Today the homepage sends people to a separate Contact page to find the form. The concept puts a free estimate request, with room for photos of the space, on the homepage and a call button on every screen."
+    },
+    {
+      "title": "Your finished work up front.",
+      "text": "The Gallery page is empty and the homepage shows only a few projects. The concept leads with your own photos of patios, pool decks, cabanas and storefronts."
+    },
+    {
+      "title": "Clear services instead of a keyword list.",
+      "text": "The homepage ends with a long block of search phrases. The concept replaces it with six service cards so visitors find what they need in seconds."
+    }
+  ]
+}

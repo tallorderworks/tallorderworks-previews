@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cypress Creek FACE | Live music for every stage of life</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#202060;--gold:#e8c850;--ink:#0d0d12}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'IBM Plex Sans',sans-serif;background:#fff;color:var(--ink);line-height:1.5}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1}
+img{display:block;max-width:100%}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:3px solid var(--ink);background:#fff}
+header img{height:40px;width:auto}
+.call{background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 14px;border-radius:6px;white-space:nowrap}
+.hero{background:var(--navy);color:#fff;padding:36px 18px 40px}
+.tag{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;margin-bottom:18px}
+.hero h1{font-size:46px;text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:16px 0 24px;font-size:17px;color:#e3e3f2}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:15px;border-radius:6px;margin-bottom:10px}
+.b1{background:var(--gold);color:var(--ink)}
+.b2{border:2px solid #fff;color:#fff}
+.marquee{background:var(--gold);color:var(--ink);font-family:'Archivo Black',sans-serif;font-size:15px;text-transform:uppercase;padding:10px 16px;white-space:nowrap;overflow:hidden}
+.rows{padding:8px 0 24px}
+.row{display:block;border-bottom:3px solid var(--ink);padding:20px 18px;text-decoration:none;color:inherit}
+.row small{display:block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#55557a;margin-bottom:6px}
+.row h3{font-size:28px;text-transform:uppercase}
+.row p{margin-top:8px;font-size:15px}
+.row img{margin-top:14px;border-radius:6px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.more{display:inline-block;margin-top:10px;font-weight:700;color:var(--navy)}
+@media (min-width:700px){body{max-width:430px;margin:0 auto;border-left:1px solid #ddd;border-right:1px solid #ddd}}
+</style>
+</head>
+<body>
+<header><img src="img/logo.png" alt="Cypress Creek FACE"><a class="call" href="tel:2814404850">Call (281) 440-4850</a></header>
+<section class="hero">
+ <div class="tag">Celebrating our 30th year</div>
+ <h1>Live music for <span>every stage</span> of life</h1>
+ <p>World class artists, a free Children's Series and summer strings camps, right here at The Centrum in Spring.</p>
+ <a class="btn b1" href="#shows">See shows and buy tickets</a>
+ <a class="btn b2" href="tel:2814404850">Call the box office</a>
+</section>
+<div class="marquee">Star Lit Series &nbsp;&bull;&nbsp; Promenade Series &nbsp;&bull;&nbsp; Children's Series &nbsp;&bull;&nbsp; Strings Camps</div>
+<div class="rows" id="shows">
+ <a class="row" href="#"><small>Star Lit Series &middot; January 23, 2027</small><h3>Take 6</h3><p>The a cappella sextet with 10 Grammy Awards, live at The Centrum.</p><img src="img/take6.webp" alt="Take 6"><span class="more">Get tickets</span></a>
+ <a class="row" href="#"><small>For families</small><h3>Children's Series and summer strings camps</h3><p>Seyba Diouf in February and Tom's Fun Band in April, plus strings camps for 6th to 9th graders.</p><span class="more">See family programs</span></a>
+</div>
+</body>
+</html>
