@@ -1,0 +1,32 @@
+{
+  "business": "Watts Pool Company",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://wattspool.com/",
+  "domain": "wattspool.com",
+  "sources_phrase": "wattspool.com",
+  "images": {
+    "logo.png": "https://wattspool.com/wp-content/uploads/2021/03/Watts-Pools-Logo-Blue@2x.png",
+    "hero.jpg": "https://wattspool.com/wp-content/uploads/2021/03/Cantrell_DSC_7994.jpg",
+    "majesty-aerial.jpg": "https://wattspool.com/wp-content/uploads/2021/03/Cantrell_DJI_0478.jpg",
+    "quiet-path.jpg": "https://wattspool.com/wp-content/uploads/2024/02/Outdoor-Haines-Quiet-Path-Project-11-min.jpg",
+    "concordia.jpg": "https://wattspool.com/wp-content/uploads/2024/02/Shaffer-Concordia-Project-3-min.jpg",
+    "firepit.jpg": "https://wattspool.com/wp-content/uploads/2021/03/Pulte-Outdoor_House1-FirePit4.jpg",
+    "briar-club.jpg": "https://wattspool.com/wp-content/uploads/2021/03/Briar-Club_night-photo.jpg",
+    "splash-pad.jpg": "https://wattspool.com/wp-content/uploads/2021/03/Margaritaville_Pic-2.jpg"
+  },
+  "changes": [
+    {
+      "title": "Sixty five years, said once and right.",
+      "text": "The current homepage says Celebrating 63 Years in the headline and over fifty years further down. The concept leads with Since 1961 and three generations, one clear story."
+    },
+    {
+      "title": "Call or start a design consult from any phone.",
+      "text": "Today the phone number and email are plain text that can't be tapped. The concept puts a tap to call button and a design consult request in the first screen."
+    },
+    {
+      "title": "Your finished pools up front.",
+      "text": "Projects like Majesty, Quiet Path and the Briar Club sit on inner pages. The concept brings them onto the homepage with the features that made each one special."
+    }
+  ]
+}
