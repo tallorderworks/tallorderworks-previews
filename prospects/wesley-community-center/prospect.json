@@ -1,0 +1,18 @@
+{
+  "business": "Wesley Community Center",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://wesleyhousehouston.org/",
+  "domain": "wesleyhousehouston.org",
+  "sources_phrase": "wesleyhousehouston.org",
+  "images": {
+    "logo.png": "https://wesleyhousehouston.org/wp-content/uploads/2018/08/wesley-logo_color-white-text_600px.png",
+    "pantry.jpg": "https://wesleyhousehouston.org/wp-content/uploads/2024/06/Food-Pantry-scaled.jpg",
+    "family.jpg": "https://wesleyhousehouston.org/wp-content/uploads/2018/08/services_photos_adult-family.jpg"
+  },
+  "changes": [
+    { "title": "Help in one tap.", "text": "A tap to call button and a Get help button sit at the top on phones." },
+    { "title": "The match up front.", "text": "The year end matching challenge gets its own card with a Give button." },
+    { "title": "Food and rent help first.", "text": "Community assistance and the food pantry lead the services." }
+  ]
+}
