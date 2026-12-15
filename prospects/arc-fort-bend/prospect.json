@@ -1,0 +1,18 @@
+{
+  "business": "The Arc of Fort Bend County",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://arcoffortbend.org/",
+  "domain": "arcoffortbend.org",
+  "sources_phrase": "arcoffortbend.org",
+  "images": {
+    "logo.png": "https://arcoffortbend.org/wp-content/uploads/2018/10/Arc-FB-logo.png",
+    "kiss.jpg": "https://arcoffortbend.org/wp-content/uploads/2019/04/slide-kiss-1600x500.jpg",
+    "friends.jpg": "https://arcoffortbend.org/wp-content/uploads/2022/07/siblings_crop-1920x600.jpg"
+  },
+  "changes": [
+    { "title": "The next date up front.", "text": "Adult Social Bowling on December 19 sits right under the main buttons." },
+    { "title": "Call in one tap.", "text": "A tap to call button stays in the header on phones." },
+    { "title": "Programs on the homepage.", "text": "Special Olympics gets its own card with a clear next step." }
+  ]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art Glass by Wells | Houston stained glass studio since 1962</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FAF7F0;--ink:#1C1B17;--soft:#5A574D;--olive:#62612F;--line:#D9D3C3;--sand:#F0EADB}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65}
+h1,h2,h3,.mark,.quote,.num{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
+.mark{font-size:25px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:30px;font-size:15px}
+nav a{text-decoration:none;color:var(--soft)}
+.tel{font-weight:600;text-decoration:none;border-bottom:2px solid var(--olive);padding-bottom:2px;white-space:nowrap}
+.eyebrow{font-size:14px;font-weight:600;color:var(--olive);margin-bottom:20px}
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:60px;align-items:center;padding-top:76px;padding-bottom:90px}
+.hero h1{font-size:82px;line-height:1.02;margin-bottom:28px}
+.hero p.lead{font-size:20px;color:var(--soft);max-width:530px;margin-bottom:34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 28px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--olive)}
+.b1{background:var(--olive);color:#fff}.b2{color:var(--olive)}
+.rose{border-radius:50%;aspect-ratio:1;width:100%;object-fit:cover}
+.cap{font-size:14px;color:var(--soft);margin-top:12px}
+.repair{background:var(--sand)}
+.repair .wrap{display:grid;grid-template-columns:5fr 7fr;gap:60px;padding-top:64px;padding-bottom:64px}
+h2{font-size:46px;line-height:1.1;margin-bottom:18px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.steps li{border-top:1px solid var(--olive);padding-top:16px;font-size:16px;color:var(--soft)}
+.steps b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:21px;line-height:1.25;color:var(--ink);margin-bottom:8px}
+.make{display:grid;grid-template-columns:4fr 8fr;gap:80px;padding-top:100px;padding-bottom:100px;align-items:start}
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:64px 1fr 1.35fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.num{color:var(--olive);font-size:20px}
+.list h3{font-size:27px;line-height:1.2}
+.list p{font-size:16px;color:var(--soft)}
+.q{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0}
+.q .wrap{display:grid;grid-template-columns:2fr 9fr 1fr}
+.quote{font-size:50px;line-height:1.18;grid-column:2}
+.q cite{display:block;font-style:normal;font-family:'Libre Franklin',sans-serif;font-size:16px;color:var(--soft);margin-top:26px;letter-spacing:0}
+.work{padding-top:100px;padding-bottom:100px}
+.g{display:grid;grid-template-columns:repeat(12,1fr);gap:56px 32px;margin-top:40px;align-items:start}
+.g figure:nth-child(1){grid-column:1/8}
+.g figure:nth-child(2){grid-column:9/13;margin-top:70px}
+.g figure:nth-child(3){grid-column:2/6}
+.g figure:nth-child(4){grid-column:7/13;margin-top:40px}
+.g img{width:100%}
+.story{display:grid;grid-template-columns:7fr 4fr;gap:90px;padding-top:0;padding-bottom:100px;align-items:center}
+.story p{margin-bottom:18px;max-width:620px}
+.worship{background:var(--ink);color:#F3EEDF}
+.worship .wrap{display:grid;grid-template-columns:4fr 7fr;gap:80px;padding-top:88px;padding-bottom:88px;align-items:center}
+.worship img{width:100%;max-width:380px}
+.worship p{color:#CFC8B4;max-width:600px;margin-bottom:26px}
+.worship ul{list-style:none;border-top:1px solid #4A473C}
+.worship li{padding:14px 0;border-bottom:1px solid #4A473C;font-family:'Fraunces',serif;font-size:20px;line-height:1.35}
+.contact{display:grid;grid-template-columns:6fr 5fr;gap:90px;padding-top:100px;padding-bottom:100px}
+label{display:block;font-weight:600;font-size:15px;margin:18px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-family:'Libre Franklin',sans-serif;padding:13px 14px;border:1px solid #B9B29D;background:#fff;color:var(--ink);border-radius:0}
+.photo{border:1.5px dashed var(--olive);padding:18px;font-size:15px;color:var(--soft);background:#fff}
+form .btn{margin-top:24px;border:0;font-family:'Libre Franklin',sans-serif;cursor:pointer}
+dl dt{font-weight:600;font-size:15px;color:var(--olive);margin-top:22px}
+dl dd{font-size:18px}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:15px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){
+ body{font-size:16px}
+ .wrap{padding-left:20px;padding-right:20px}
+ nav{display:none}
+ header .wrap{padding-top:16px;padding-bottom:16px;gap:12px}.mark{font-size:20px}.tel{font-size:15px}
+ .hero,.repair .wrap,.make,.story,.worship .wrap,.contact{grid-template-columns:1fr;gap:34px}
+ .hero{padding-top:40px;padding-bottom:56px}
+ .eyebrow{margin-bottom:14px}
+ .hero h1{font-size:46px;margin-bottom:18px}.hero p.lead{font-size:18px;margin-bottom:24px}
+ .btns .btn{flex:1 1 100%;text-align:center}
+ h2{font-size:34px}
+ .repair .wrap,.worship .wrap{padding-top:52px;padding-bottom:52px}
+ .steps{grid-template-columns:1fr;gap:22px}
+ .make,.work,.contact{padding-top:60px;padding-bottom:60px}.story{padding-bottom:60px}
+ .list li{grid-template-columns:38px 1fr;gap:6px 10px}.list p{grid-column:2}.list h3{font-size:24px}
+ .make img{max-width:220px}
+ .q{padding:54px 0}.q .wrap{display:block}.quote{font-size:31px}
+ .g{grid-template-columns:1fr;gap:34px;margin-top:26px}
+ .g figure:nth-child(n){grid-column:1;margin-top:0}
+ .g figure:nth-child(3){width:78%}
+ .worship img{max-width:240px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="mark" href="#">Art Glass by Wells</a>
+<nav><a href="#make">What we make</a><a href="#repair">Repairs</a><a href="#work">Our work</a><a href="#worship">Churches</a><a href="#contact">Contact</a></nav>
+<a class="tel" href="tel:+17137293699">713-729-3699</a></div></header>
+
+<section class="wrap hero">
+ <div>
+  <p class="eyebrow">Houston stained glass studio since 1962</p>
+  <h1>Glass made by hand, for one place only.</h1>
+  <p class="lead">Stained glass windows, beveled doors, domes and etched panels, designed and built in our Houston studio. And careful repair for the glass you already love.</p>
+  <div class="btns"><a class="btn b1" href="#contact">Request a quote</a><a class="btn b2" href="tel:+17137293699">Call the studio</a></div>
+ </div>
+ <figure><img class="rose" src="img/ceiling.jpg" alt="Round stained glass ceiling in red, green and gold"><figcaption class="cap">Custom stained glass ceiling, seen from below</figcaption></figure>
+</section>
+
+<section class="repair" id="repair"><div class="wrap">
+ <div><h2>Broken glass in your front door?</h2><p>Send us a photo. In most cases we can match the glass and give you an estimated cost from the picture alone.</p></div>
+ <ol class="steps">
+  <li><b>Take two photos</b>Stand inside the door. One close up of the damage, one of the whole panel.</li>
+  <li><b>Tell us where you are</b>Your name, phone, address and subdivision help us identify the glass.</li>
+  <li><b>We come to you</b>Our technicians can replace cracked pieces without taking the panel out of the door.</li>
+ </ol>
+</div></section>
+
+<section class="wrap make" id="make">
+ <div><h2>What we make</h2><img src="img/wisteria.jpg" alt="Tall wisteria window in the Tiffany style"><p class="cap">Wisteria window in the Tiffany style, built with the copperfoil method</p></div>
+ <ol class="list">
+  <li><span class="num">1</span><h3>Stained glass windows</h3><p>Original designs for homes, schools and chapels, with hand painted details.</p></li>
+  <li><span class="num">2</span><h3>Leaded and beveled doors</h3><p>Entryways, sidelights and transoms, or new panels set into the doors you have.</p></li>
+  <li><span class="num">3</span><h3>Domes and ceilings</h3><p>Curved panels on hand welded steel frames, in any size or radius.</p></li>
+  <li><span class="num">4</span><h3>Etched glass</h3><p>Deep carving, solid frost and shading, cut by hand.</p></li>
+  <li><span class="num">5</span><h3>Restoration</h3><p>Historic panels cleaned, releaded and repaired with closely matched glass and brushwork.</p></li>
+  <li><span class="num">6</span><h3>Showers, stairs and wine rooms</h3><p>Frameless enclosures, glass railings and all glass rooms, measured and installed.</p></li>
+ </ol>
+</section>
+
+<section class="q"><div class="wrap"><blockquote class="quote">“They helped me with two projects and were able to bring my vision to life.”<cite>Priscilla D, Google review. Rated 4.7 from 34 Google reviews.</cite></blockquote></div></section>
+
+<section class="wrap work" id="work">
+ <h2>From the studio</h2>
+ <div class="g">
+  <figure><img src="img/arch.jpg" alt="Arched stained glass window with white flowers on a blue sky"><figcaption class="cap">Arched window with white blossoms</figcaption></figure>
+  <figure><img src="img/waterfall.jpg" alt="Stained glass waterfall window"><figcaption class="cap">Waterfall window</figcaption></figure>
+  <figure><img src="img/entry.jpg" alt="Grand entry with leaded glass doors, sidelights and transom"><figcaption class="cap">Entry doors, side windows and transom</figcaption></figure>
+  <figure><img src="img/dome.jpg" alt="Gold and amber stained glass dome"><figcaption class="cap">Nine foot dome for a downtown Houston law office</figcaption></figure>
+ </div>
+</section>
+
+<section class="wrap story">
+ <div><h2>Three generations at the same craft</h2>
+ <p>Art Glass by Wells has been family owned and operated in Houston since 1962. Every project starts with a small scale drawing and glass samples. Once you approve them, we draw the full size pattern and build a sample section, so you can see the real glass before we commit to it.</p>
+ <p>Then each piece is cut by hand, assembled, and soldered front and back at every intersection. Most of our artists have been with the studio for many years and work as a team.</p>
+ <p>We crate and ship across the United States.</p></div>
+ <figure><img src="img/install.jpg" alt="Two people on scaffolding installing a stained glass dome"><figcaption class="cap">Setting a dome into place</figcaption></figure>
+</section>
+
+<section class="worship" id="worship"><div class="wrap">
+ <img src="img/church.jpg" alt="Gothic arched church window with a painted figure">
+ <div><h2>Caring for the windows of churches and synagogues</h2>
+ <p>We repair, restore and protect stained glass in places of worship, from a single cracked piece to a full set of windows. Our work includes:</p>
+ <ul><li>Antioch Missionary Baptist Church, Houston</li><li>Annunciation Greek Orthodox Cathedral, Houston</li><li>Beth Yeshurun Congregation, Houston</li><li>First United Methodist Church, Winnie</li></ul></div>
+</div></section>
+
+<section class="wrap contact" id="contact">
+ <div><h2>Tell us about your glass</h2><p>A photo and rough dimensions are the best place to start.</p>
+ <form onsubmit="return false">
+  <label for="n">Your name</label><input id="n" type="text">
+  <label for="p">Phone or email</label><input id="p" type="text">
+  <label for="w">What do you need?</label><select id="w"><option>Repair of broken glass</option><option>A new window or door</option><option>A dome or ceiling</option><option>Etched glass</option><option>Church or historic restoration</option><option>Shower, stairs or wine room</option></select>
+  <label>Photos</label><div class="photo">Add photos from your phone or computer</div>
+  <label for="m">Dimensions and details</label><textarea id="m" rows="4"></textarea>
+  <button class="btn b1" type="submit">Request a quote</button>
+ </form></div>
+ <div><h2>Visit the studio</h2><p>Near South Main (Hwy 90) and Chimney Rock.</p>
+ <dl><dt>Address</dt><dd>12307 Chimney Rock Rd, Houston, Texas 77035</dd>
+ <dt>Phone</dt><dd><a href="tel:+17137293699">713-729-3699</a></dd>
+ <dt>Email</dt><dd><a href="mailto:artglass1962@gmail.com">artglass1962@gmail.com</a></dd>
+ <dt>Hours</dt><dd>Monday to Friday, 8:30 AM to 5:00 PM<br>Most Saturdays, 10:00 AM to 2:00 PM, by appointment only</dd>
+ <dt>On site repairs</dt><dd>Houston, Bellaire, West University, River Oaks, Memorial, the Heights, Sugar Land, Missouri City, Richmond and Katy</dd></dl></div>
+</section>
+<footer><div class="wrap"><span>Art Glass by Wells, 12307 Chimney Rock Rd, Houston, Texas 77035</span><span><a href="tel:+17137293699">713-729-3699</a></span><span>Monday to Friday, 8:30 AM to 5:00 PM</span></div></footer>
+</body>
+</html>

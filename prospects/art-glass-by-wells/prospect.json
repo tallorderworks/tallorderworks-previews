@@ -1,0 +1,23 @@
+{
+  "business": "Art Glass by Wells",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://artglassbywells.com/",
+  "domain": "artglassbywells.com",
+  "sources_phrase": "artglassbywells.com",
+  "images": {
+    "ceiling.jpg": "https://artglassbywells.com/i/u/2000621/i/stained_glass_ceiling_anderson_ezr.jpg",
+    "wisteria.jpg": "https://artglassbywells.com/i/u/2000621/i/wilson_wisteria_ezr.jpg",
+    "arch.jpg": "https://artglassbywells.com/i/u/2000621/i/Furnin_043_ezr.jpg",
+    "waterfall.jpg": "https://artglassbywells.com/i/u/2000621/i/IMG_2715.JPG",
+    "entry.jpg": "https://artglassbywells.com/i/u/2000621/i/grand_entry.jpg",
+    "dome.jpg": "https://artglassbywells.com/i/u/2000621/i/stained_glass_dome_rusty_hardin.jpg",
+    "install.jpg": "https://artglassbywells.com/i/u/2000621/i/sims_dome_install.jpg",
+    "church.jpg": "https://artglassbywells.com/i/u/2000621/i/oldhausen_ezr.JPG"
+  },
+  "changes": [
+    { "title": "A quote request that reaches you.", "text": "There is no quote form today, and the sales address printed on the Contact page is missing a letter, so mail to it will not arrive. The concept puts a short request form with room for photos on the homepage." },
+    { "title": "Broken door glass gets its own path.", "text": "Your photo estimate is a real convenience, but it sits on an inner page. The concept explains it in three steps near the top, with a tap to call button on every phone." },
+    { "title": "The glass itself, shown large.", "text": "On a phone the current homepage opens with thirteen menu boxes before the first photo. The concept opens with one of your ceilings and follows with windows, doors and a dome." }
+  ]
+}
