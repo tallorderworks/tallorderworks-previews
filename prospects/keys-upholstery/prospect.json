@@ -1,0 +1,36 @@
+{
+  "business": "Keys Upholstery",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://www.keysupholstery.com/",
+  "domain": "keysupholstery.com",
+  "sources_phrase": "keysupholstery.com",
+  "images": {
+    "wing-chairs.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/fc842a8c7c7945bf86bbe922a784190f",
+    "louis.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/47e4bf79002f41daa18dd00a4f215762",
+    "green-chair.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/fb6b8353c7e74ed2b64f88e6048585c4",
+    "blue-leather.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/e5c57efde0e64f84bd28f2c63c43ad0d",
+    "at-home.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/e8fa96ecd5e7481eb0e849e24952766e",
+    "loveseat.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/b3dff6ebbee34909afb75afde8125754",
+    "kitchen-bench.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/3128280567e7428694b40418fa8b99bf",
+    "office-chairs.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/0a4bcec76c1e4bb0a09fce6cddb86123",
+    "custom-sofa.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/ea587538e5674c209e040650e76c915d",
+    "corner-seating.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/7897bc5207a84838aa355dac9103133e",
+    "headboard.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/4795188b54d7457b8f59ca192c6d9e95",
+    "white-sofa.jpg": "https://storage.googleapis.com/production-hostgator-v1-0-7/177/600177/j1VJExCJ/328cd463a19c4573ad4bfc2f5455c622"
+  },
+  "changes": [
+    {
+      "title": "A quote request with a photo.",
+      "text": "You already give free yardage and labor quotes by phone or email, but the contact form only takes a written message. The concept lets a customer send a photo of the piece and its size in one step, right from their phone."
+    },
+    {
+      "title": "Your finished pieces up front.",
+      "text": "On a phone, the current homepage shows one project and the rest sit on a separate page. The concept opens with three of your chairs and keeps showing finished work all the way down."
+    },
+    {
+      "title": "Since 1967, told one way.",
+      "text": "The homepage says over 43 years and the About page says over 54. The concept leads with Since 1967 and three generations, one clear story."
+    }
+  ]
+}

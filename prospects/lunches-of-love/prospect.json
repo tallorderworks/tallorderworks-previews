@@ -1,0 +1,18 @@
+{
+  "business": "Lunches of Love",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://lunchesoflove.net/",
+  "domain": "lunchesoflove.net",
+  "sources_phrase": "lunchesoflove.net",
+  "images": {
+    "logo.png": "https://lunchesoflove.net/wp-content/uploads/2013/07/logo.png",
+    "kids.jpg": "https://lunchesoflove.net/wp-content/uploads/2013/07/bowie2-e1383948795933.jpg",
+    "bags.jpg": "https://lunchesoflove.net/wp-content/uploads/2026/04/examples-819x1024.jpg"
+  },
+  "changes": [
+    { "title": "Today's reach up front.", "text": "The 2,900+ children fed every weekend lead the page." },
+    { "title": "Give or volunteer in one tap.", "text": "Donate and volunteer buttons sit right under the headline." },
+    { "title": "The next event on the homepage.", "text": "Taste of Fort Bend on January 14 gets its own card." }
+  ]
+}
