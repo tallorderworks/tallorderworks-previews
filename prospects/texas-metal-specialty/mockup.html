@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texas Metal Specialty Company</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2026;--steel:#2b3038;--red:#b3201e;--navy:#24306e;--light:#f2f3f5}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'Source Sans 3',sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.45}
+h1,h2,h3,.badge,.btn,.call{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+header{background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;gap:10px}
+header .brand{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;line-height:1.05;text-transform:uppercase}
+header img{height:46px;width:46px;object-fit:contain;background:#fff;border-radius:4px;padding:2px}
+.call{background:var(--red);color:#fff;font-weight:700;font-size:18px;padding:9px 12px;white-space:nowrap}
+.hero{position:relative;color:#fff;padding:34px 18px 26px;background:var(--steel)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,32,38,.55),rgba(29,32,38,.92)),url(img/shop.jpg) center/cover}
+.hero>*{position:relative}
+.badge{display:inline-block;border:2px solid #fff;font-weight:700;font-size:16px;padding:3px 10px;margin-bottom:14px}
+.hero h1{font-weight:800;font-size:44px;line-height:.98}
+.hero p{margin:14px 0 18px;font-size:17px;color:#e3e5ea}
+.btn{display:block;text-align:center;font-weight:700;font-size:21px;padding:13px;margin-top:10px}
+.b1{background:var(--red);color:#fff}.b2{background:#fff;color:var(--ink)}
+.hours{margin-top:14px;font-size:15px;color:#cfd3da}
+.strip{display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--navy);color:#fff;text-align:center}
+.strip div{padding:12px 4px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;line-height:1.1;border-right:1px solid rgba(255,255,255,.2)}
+.strip div:last-child{border:0}
+.strip b{display:block;font-size:24px}
+.svc{padding:24px 16px 28px;background:var(--light)}
+.svc h2{font-weight:800;font-size:30px;margin-bottom:14px}
+.card{background:#fff;border-left:5px solid var(--red);margin-bottom:12px;overflow:hidden}
+.card img{width:100%;height:150px;object-fit:cover}
+.card div{padding:14px}
+.card h3{font-weight:700;font-size:22px;margin-bottom:4px}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.list span{background:#fff;padding:10px 12px;font-weight:600;border-left:4px solid var(--navy)}
+@media(min-width:800px){.hero{padding:70px 8vw}.hero h1{font-size:72px;max-width:760px}.btn{display:inline-block;padding:13px 26px;margin-right:10px}.svc{padding:40px 8vw}.list{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="img/logo.png" alt="Texas Metal Specialty Company logo"><span>Texas Metal<br>Specialty Co.</span></div><a class="call" href="tel:+17136889930">Call 713-688-9930</a></header>
+<section class="hero">
+<span class="badge">Since 1947 in Houston</span>
+<h1>Precision metal parts, from prototype to production.</h1>
+<p>Stainless, aluminum, carbon steel and specialty alloys, cut, bent and welded to your drawings.</p>
+<a class="btn b1" href="tel:+17136889930">Call 713-688-9930</a>
+<a class="btn b2" href="mailto:production@texasmetalspecialty.com?subject=Quote%20request">Request a quote</a>
+<p class="hours">Monday to Friday, 6am to 2pm &middot; 4723 Pinemont Dr, Houston</p>
+</section>
+<div class="strip"><div><b>1947</b>Founded</div><div><b>Solid Edge</b>Shop drawings</div><div><b>6am</b>Open weekdays</div></div>
+<section class="svc">
+<h2>What we make</h2>
+<div class="card"><img src="img/fab.jpg" alt="Fabricated metal work at Texas Metal Specialty"><div><h3>General fabrication</h3><p>Custom parts and assemblies built to your specs, one prototype or a full run.</p></div></div>
+<div class="list"><span>Laser cutting</span><span>Robotic welding</span><span>Brake and roll</span><span>Shear and punch</span><span>Saw cutting</span><span>Waterjet cutting</span><span>Welding</span><span>Truck and van outfitting</span></div>
+</section>
+</body>
+</html>

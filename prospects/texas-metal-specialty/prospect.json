@@ -1,0 +1,18 @@
+{
+  "business": "Texas Metal Specialty Company",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://www.texasmetalspecialty.com/",
+  "domain": "texasmetalspecialty.com",
+  "sources_phrase": "texasmetalspecialty.com",
+  "images": {
+    "logo.png": "https://static.wixstatic.com/media/10a9dc_e663d6abe8c24df48136d49f6f353837~mv2.png",
+    "shop.jpg": "https://static.wixstatic.com/media/10a9dc_ca1beb62e105456797da5adac1be10f3~mv2.jpg",
+    "fab.jpg": "https://static.wixstatic.com/media/10a9dc_373a266ee924431a9df4209e78824a58~mv2.jpg"
+  },
+  "changes": [
+    { "title": "Call in one tap.", "text": "The main line sits in the header and the hero, so a buyer can call from a phone without hunting for the Contact page." },
+    { "title": "A quote request up top.", "text": "Request a quote opens an email to production with the subject filled in, right under the headline." },
+    { "title": "Say what you make.", "text": "Since 1947, precision parts from prototype to production, and the core services, show on the first screen." }
+  ]
+}
