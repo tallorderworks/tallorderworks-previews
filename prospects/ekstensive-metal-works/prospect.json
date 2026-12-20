@@ -7,12 +7,20 @@
   "sources_phrase": "ekstensive.com",
   "images": {
     "logo.png": "https://images.squarespace-cdn.com/content/v1/55dcd328e4b0ddb722b9c5e2/1492224236846-FWZEUVTQK4S5176XSXMN/Ekstensive+Logo",
-    "build.jpg": "https://images.squarespace-cdn.com/content/v1/55dcd328e4b0ddb722b9c5e2/1562706938504-VXIT6S9Y5KD2NGIHK56P/EKMW+BD.jpeg",
-    "frontkits.png": "https://images.squarespace-cdn.com/content/v1/55dcd328e4b0ddb722b9c5e2/1509668666934-KRAH1X1LIQKLOKYEXGKZ/Front+Kits.png"
+    "build.jpg": "https://images.squarespace-cdn.com/content/v1/55dcd328e4b0ddb722b9c5e2/1562706938504-VXIT6S9Y5KD2NGIHK56P/EKMW+BD.jpeg"
   },
   "changes": [
-    { "title": "Call in one tap.", "text": "The shop number sits in the header and the hero, so a customer can call from a phone instead of copying it out of the footer." },
-    { "title": "Estimates up top.", "text": "Request an estimate is the first button under the headline, not a link further down the page." },
-    { "title": "Builds, parts and dealers, each with a clear path.", "text": "Custom builds, the online shop and the dealer program each get one row, so every kind of customer knows where to go." }
+    {
+      "title": "Call in one tap.",
+      "text": "The shop number sits in the header and the hero, so a customer can call from a phone instead of copying it out of the footer."
+    },
+    {
+      "title": "Estimates up top.",
+      "text": "Request an estimate is the first button under the headline, not a link further down the page."
+    },
+    {
+      "title": "Builds, parts and dealers, each with a clear path.",
+      "text": "Custom builds, the online shop and the dealer program each get one row, so every kind of customer knows where to go."
+    }
   ]
 }
