@@ -1,0 +1,23 @@
+{
+  "business": "A&L Pump & Well Service",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://alpumpandwell.com/",
+  "domain": "alpumpandwell.com",
+  "sources_phrase": "alpumpandwell.com",
+  "images": {
+    "hero.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1071-3.jpg",
+    "rig-truck.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_10771.jpg",
+    "crew-rig.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1078-1.jpg",
+    "pressure-tank.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1080.jpg",
+    "pump.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1085.jpg",
+    "septic.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1089.jpg",
+    "father-son.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1088.jpg",
+    "flag-rig.jpg": "https://alpumpandwell.com/wp-content/uploads/2018/01/img_1083.jpg"
+  },
+  "changes": [
+    { "title": "A real homepage, not a blog.", "text": "Today alpumpandwell.com is a free blog whose newest post is from January 2018, and the Water Wells and Septic Systems pages return Page Not Found. The concept gives each service its own clear section." },
+    { "title": "Call or request a job from any phone.", "text": "The concept keeps a tap to call bar at the bottom of the screen and adds a short request form for a new well, a pump repair or an aerobic septic system." },
+    { "title": "Seventy years of family work, up front.", "text": "The Smith family story and your own photos of the rigs, the trucks and the crew now lead the page instead of sitting behind the About and Photos links." }
+  ]
+}
