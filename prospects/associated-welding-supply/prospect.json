@@ -1,0 +1,17 @@
+{
+  "business": "Associated Welding Supply, Inc.",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://associatedweldingsupply.com",
+  "domain": "associatedweldingsupply.com",
+  "sources_phrase": "associatedweldingsupply.com",
+  "images": {
+    "shop.jpg": "https://associatedweldingsupply.com/brochure_images/page3a1.jpg",
+    "rental.jpg": "https://associatedweldingsupply.com/brochure_images/page5a2.jpg"
+  },
+  "changes": [
+    { "title": "Call from any phone.", "text": "The current homepage opens shrunken on phones and the number is plain text. The sketch puts a tap to call button at the top." },
+    { "title": "Rentals up front.", "text": "Weekly and monthly rentals sit on a separate page today. The sketch shows them on the first screen." },
+    { "title": "Repairs in plain view.", "text": "Warranty repair for Miller, Lincoln and ESAB is easy to miss now. The sketch gives it its own card." }
+  ]
+}
