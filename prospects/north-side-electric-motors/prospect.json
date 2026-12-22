@@ -1,0 +1,17 @@
+{
+  "business": "North Side Electric Motors",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://northsideelectricmotors.com",
+  "domain": "northsideelectricmotors.com",
+  "sources_phrase": "northsideelectricmotors.com",
+  "images": {
+    "logo.png": "https://northsideelectricmotors.com/wp-content/themes/northsideelectric/images/north-side-electric-motors-logo.png",
+    "pumps.jpg": "https://northsideelectricmotors.com/wp-content/themes/northsideelectric/images/home-hero-3.jpg"
+  },
+  "changes": [
+    { "title": "A repair request up top.", "text": "Today the homepage has a phone number and no way to send details. The sketch adds a repair request button on the first screen." },
+    { "title": "Since 1966, said early.", "text": "Your history page tells a great story. The sketch puts the founding year in the first line a visitor reads." },
+    { "title": "Capabilities in plain view.", "text": "Fractional to 3,000 HP and warranty center work sit on inner pages now. The sketch gives them their own cards." }
+  ]
+}
