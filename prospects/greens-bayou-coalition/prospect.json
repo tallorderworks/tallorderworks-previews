@@ -1,0 +1,32 @@
+{
+  "business": "Greens Bayou Coalition",
+  "type": "mockup",
+  "published": true,
+  "site_url": "https://www.greensbayou.org/",
+  "domain": "greensbayou.org",
+  "sources_phrase": "greensbayou.org",
+  "images": {
+    "logo.png": "https://static.wixstatic.com/media/b0fff3_162bf0b3d62947b19888e7cbf8af872a~mv2.jpg",
+    "hero.jpg": "https://static.wixstatic.com/media/b0fff3_e58ce4acded34e6e9c80013cd6c3c690~mv2.jpeg/v1/fill/w_1800,h_1200,al_c,q_85/b0fff3_e58ce4acded34e6e9c80013cd6c3c690~mv2.jpeg",
+    "cleanup.jpg": "https://static.wixstatic.com/media/b0fff3_8e5fed1bfa00418da54c0e43440799b7~mv2.jpg/v1/fill/w_1800,h_700,al_c,q_85/b0fff3_8e5fed1bfa00418da54c0e43440799b7~mv2.jpg",
+    "planting.jpg": "https://static.wixstatic.com/media/b0fff3_930bffe2619f4126908b801ed6fe5fed~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85/b0fff3_930bffe2619f4126908b801ed6fe5fed~mv2.jpg",
+    "bayou.jpg": "https://static.wixstatic.com/media/b0fff3_494df3707b574be1907b0daece210cf9~mv2.jpg",
+    "regatta.jpg": "https://static.wixstatic.com/media/b0fff3_c9503f736dac4dcfa1fb3a447299d0b4~mv2.jpeg/v1/fill/w_1200,h_900,al_c,q_85/b0fff3_c9503f736dac4dcfa1fb3a447299d0b4~mv2.jpeg",
+    "event.jpg": "https://static.wixstatic.com/media/b0fff3_84c5a220be2d45a3a3cc8a02ef7b4113~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_85/b0fff3_84c5a220be2d45a3a3cc8a02ef7b4113~mv2.jpg",
+    "kayak.jpg": "https://static.wixstatic.com/media/b0fff3_268ab3cfd51c4065a976115ed289b0be~mv2.jpeg/v1/fill/w_1200,h_900,al_c,q_85/b0fff3_268ab3cfd51c4065a976115ed289b0be~mv2.jpeg"
+  },
+  "changes": [
+    {
+      "title": "Donate and volunteer, right up front.",
+      "text": "Both buttons sit in the first screen. Today volunteering is only reachable through the Get Involved menu."
+    },
+    {
+      "title": "Your impact in numbers.",
+      "text": "The 98 volunteers and 820 pounds of trash from Trash Bash 2025 and the 800,000 residents along the watershed now lead the page instead of sitting on inner pages."
+    },
+    {
+      "title": "Programs at a glance.",
+      "text": "Bayou restoration, flood resilience, parks and trails, and education appear as cards on the homepage, so a sponsor sees your work without opening a menu."
+    }
+  ]
+}

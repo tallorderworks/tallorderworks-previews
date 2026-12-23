@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greens Bayou Coalition</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1C68AE;--deep:#0F3D66;--green:#5FAE3A;--mist:#EEF5FA;--ink:#17283A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'Work Sans',sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.55}
+h1,h2,h3,.num b,blockquote{font-family:'Lora',serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e3ebf2}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Lora',serif;font-weight:700;font-size:20px;color:var(--deep);line-height:1.1}
+.brand img{width:46px;height:46px;object-fit:contain}
+nav{display:flex;gap:26px;font-weight:500;font-size:15px}
+.hbtn{display:flex;gap:10px}
+.btn{display:inline-block;font-weight:600;padding:12px 22px;border-radius:999px;font-size:16px;text-align:center}
+.give{background:var(--green);color:#fff}
+.vol{border:2px solid currentColor}
+.hero{position:relative;min-height:640px;color:#fff;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,61,102,.05) 20%,rgba(15,61,102,.85) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;width:100%}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:700;color:#CFE9BE}
+.hero h1{font-size:68px;line-height:1.02;margin:12px 0 16px;max-width:820px}
+.hero p{font-size:20px;max-width:640px;margin-bottom:26px}
+.hero .btn{margin-right:10px;margin-bottom:10px}
+.hero .vol{color:#fff}
+.nums{background:var(--deep);color:#fff}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
+.num b{display:block;font-size:46px;line-height:1;color:#CFE9BE}
+.num span{font-size:15px;opacity:.9}
+.story{padding:96px 0}
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.story h2,.programs h2,.involve h2{font-size:42px;line-height:1.12;color:var(--deep);margin-bottom:18px}
+.step{border-left:4px solid var(--green);padding:4px 0 4px 18px;margin-bottom:22px}
+.step h3{font-size:21px;margin-bottom:4px;color:var(--blue)}
+.story img{border-radius:14px;height:440px;width:100%;object-fit:cover}
+.programs{background:var(--mist);padding:90px 0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:30px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 0 #d7e4ee}
+.card img{height:170px;width:100%;object-fit:cover}
+.card div{padding:18px 20px 22px}
+.card h3{font-size:20px;color:var(--deep);margin-bottom:6px;line-height:1.2}
+.card p{font-size:15px}
+.tile{height:170px;background:var(--blue);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Lora',serif;font-size:30px;font-style:italic}
+.involve{padding:90px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+.ev{display:grid;grid-template-columns:200px 1fr;border:1px solid #dde7ef;border-radius:14px;overflow:hidden}
+.ev img{height:100%;width:100%;object-fit:cover;min-height:190px}
+.ev div{padding:22px}
+.ev h3{font-size:22px;color:var(--deep);margin-bottom:6px}
+.ev a{display:inline-block;margin-top:10px;font-weight:600;color:var(--blue);border-bottom:2px solid var(--green)}
+.band{background:var(--blue);color:#fff;padding:70px 0;text-align:center}
+.band h2{font-size:40px;line-height:1.15;margin-bottom:12px}
+.band p{max-width:640px;margin:0 auto 24px;font-size:18px}
+.band .vol{color:#fff;margin-left:10px}
+footer{background:var(--ink);color:#cfd9e3;padding:48px 0 36px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer b{color:#fff;font-family:'Lora',serif;font-size:19px;display:block;margin-bottom:8px}
+footer a{color:#fff}
+@media(max-width:900px){
+ nav{display:none}
+ .wrap{padding:0 18px}
+ header .wrap{height:66px}
+ .brand{font-size:16px}.brand img{width:38px;height:38px}
+ .hbtn .vol{display:none}
+ .btn{padding:11px 18px;font-size:15px}
+ .hero{min-height:560px}
+ .hero h1{font-size:42px}
+ .hero p{font-size:17px}
+ .hero .btn{display:block;margin-right:0}
+ .nums .wrap{grid-template-columns:1fr 1fr;padding-top:32px;padding-bottom:32px}
+ .num b{font-size:36px}
+ .story{padding:60px 0}
+ .story .wrap,.grid2{grid-template-columns:1fr;gap:28px}
+ .story img{height:240px}
+ .story h2,.programs h2,.involve h2,.band h2{font-size:31px}
+ .programs,.involve{padding:60px 0}
+ .cards{grid-template-columns:1fr}
+ .ev{grid-template-columns:1fr}
+ .ev img{height:190px}
+ .band .vol{margin:10px 0 0}
+ .band .btn{display:block}
+ footer .wrap{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#"><img src="img/logo.png" alt="Greens Bayou Coalition heron">Greens Bayou<br>Coalition</a>
+<nav><a href="#">About</a><a href="#">Programs</a><a href="#">Events</a><a href="#">Get Involved</a><a href="#">News</a></nav>
+<div class="hbtn"><a class="btn vol" href="#" style="color:var(--deep)">Volunteer</a><a class="btn give" href="#">Donate</a></div>
+</div></header>
+
+<section class="hero"><img src="img/hero.jpg" alt="Paddlers in a canoe on Greens Bayou">
+<div class="wrap">
+<div class="eyebrow">Greens Bayou Coalition</div>
+<h1>This is our bayou. Help us keep it healthy.</h1>
+<p>We work for flood resilience, native habitat, and parks and trails along Greens Bayou, one of Houston's most valuable natural resources.</p>
+<a class="btn give" href="#">Donate today</a><a class="btn vol" href="#">Volunteer with us</a>
+</div></section>
+
+<section class="nums"><div class="wrap">
+<div class="num"><b>45</b><span>miles of bayou across Harris County</span></div>
+<div class="num"><b>800,000+</b><span>residents in the watershed</span></div>
+<div class="num"><b>98</b><span>volunteers at Trash Bash 2025</span></div>
+<div class="num"><b>820 lbs</b><span>of trash pulled from the bayou that day</span></div>
+</div></section>
+
+<section class="story"><div class="wrap">
+<div>
+<h2>From a flood task force to a home for the whole watershed</h2>
+<div class="step"><h3>The problem</h3><p>After Tropical Storm Allison, neighbors and agencies came together in 2002 to tackle flooding in north Houston.</p></div>
+<div class="step"><h3>What we do</h3><p>We host cleanups, plant trees, push for parks, trails and boat launches, monitor water quality and advocate for flood mitigation.</p></div>
+<div class="step"><h3>Who it helps</h3><p>The 800,000 plus residents along the watershed, and the kids who join our on the water education program.</p></div>
+</div>
+<img src="img/cleanup.jpg" alt="Trash Bash volunteers gathered at Crowley Park">
+</div></section>
+
+<section class="programs"><div class="wrap">
+<h2>Our programs</h2>
+<div class="cards">
+<div class="card"><img src="img/planting.jpg" alt="Volunteers laying sod along the bayou"><div><h3>Bayou Restoration</h3><p>Cleanups and tree plantings that bring native habitat back.</p></div></div>
+<div class="card"><img src="img/bayou.jpg" alt="Greens Bayou lined with trees"><div><h3>Flood Mitigation and Resilience</h3><p>Advocacy for detention basins and channel improvements.</p></div></div>
+<div class="card"><img src="img/regatta.jpg" alt="A paddler in a canoe on the Greens Bayou Paddling Trail"><div><h3>Parks, Trails and Recreation</h3><p>Parks, trails and boat launches that connect the watershed.</p></div></div>
+<div class="card"><div class="tile">On the water</div><div><h3>Education</h3><p>An on the water environmental education program for kids.</p></div></div>
+</div>
+</div></section>
+
+<section class="involve"><div class="wrap">
+<h2>Ways to get involved</h2>
+<div class="grid2">
+<div class="ev"><img src="img/kayak.jpg" alt="A kayaker on Greens Bayou during the Regatta"><div><h3>Annual Regatta</h3><p>Serious racers, people out to enjoy the bayou and conservationists paddle the Greens Bayou Paddling Trail and clean up floatables along the way.</p><a href="#">See this year's results</a></div></div>
+<div class="ev"><img src="img/event.jpg" alt="Guests at the Annual Fundraising Event"><div><h3>Annual Fundraising Event</h3><p>Networking, a mission keynote and a year of progress, with thanks to the sponsors who make it possible.</p><a href="#">Become a sponsor</a></div></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Give back to Greens Bayou</h2>
+<p>We are a 501(c)(3) funded by donations, grants and sponsorships. Your support funds our mission driven projects and programs.</p>
+<a class="btn give" href="#">Donate</a><a class="btn vol" href="#">Volunteer</a>
+</div></section>
+
+<footer><div class="wrap">
+<div><b>Greens Bayou Coalition</b>16945 Northchase Dr #1900<br>Houston, TX 77060<br><a href="tel:+12818742142">(281) 874-2142</a><br><a href="mailto:info@greensbayou.org">info@greensbayou.org</a></div>
+<div><b>Learn more</b>2025 Impact Statement<br>Form 990<br>Leadership</div>
+<div><b>Stay updated</b>Sign up for our newsletter<br>#SupportTheBayou</div>
+</div></footer>
+</body>
+</html>
