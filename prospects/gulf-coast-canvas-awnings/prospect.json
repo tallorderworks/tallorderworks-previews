@@ -1,0 +1,18 @@
+{
+  "business": "Gulf Coast Canvas Awnings",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://www.gulfcoastcanvasawnings.com/",
+  "domain": "gulfcoastcanvasawnings.com",
+  "sources_phrase": "gulfcoastcanvasawnings.com",
+  "images": {
+    "canopy.jpg": "https://images.squarespace-cdn.com/content/v1/5afe19b89d5abb769d042ea0/1530661282584-P4S2SP7O5EISALPDBIPR/Commercial+Canopy.JPG?format=1000w",
+    "arch.jpg": "https://images.squarespace-cdn.com/content/v1/5afe19b89d5abb769d042ea0/1578493416744-99E9TDYO0KIUYWGQ79RW/IMG_7118.JPG?format=1000w",
+    "red.jpg": "https://images.squarespace-cdn.com/content/v1/5afe19b89d5abb769d042ea0/1560528926253-OKEHZ57UN29CUXX0K11U/Cover%2BNew%2BWebsite%2BBannerA2.jpg?format=1000w"
+  },
+  "changes": [
+    { "title": "Call in one tap.", "text": "The main line sits in the header on every phone screen." },
+    { "title": "Custom requests up front.", "text": "A request button for custom awnings sits right under the headline." },
+    { "title": "Since 1984, said plainly.", "text": "Your years in business lead the page instead of a raw image file name." }
+  ]
+}
