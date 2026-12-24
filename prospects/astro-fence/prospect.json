@@ -1,0 +1,18 @@
+{
+  "business": "Astro Fence Co.",
+  "type": "mockup",
+  "published": false,
+  "site_url": "https://www.astrofence.com",
+  "domain": "astrofence.com",
+  "sources_phrase": "astrofence.com",
+  "images": {
+    "logo.png": "https://www.astrofence.com/wp-content/uploads/2015/12/cropped-Astro-Fence-Logo-web-1.png",
+    "texas-childrens.jpg": "https://www.astrofence.com/wp-content/uploads/2015/12/Texas-Childrens-Hospital-West-Campus-Site-Visit-5-13-JDA-1-web.jpg",
+    "steel-gates.jpg": "https://www.astrofence.com/wp-content/uploads/2015/12/Steel-Fence-and-Gates-St-Johns-1-web.jpg"
+  },
+  "changes": [
+    { "title": "Your number up top.", "text": "The current homepage shows no phone number. The sketch puts a tap to call button in the header and in the first screen." },
+    { "title": "A quote request, not a dead end.", "text": "The homepage ends in a Nothing Found note. The sketch replaces it with a Request a quote button." },
+    { "title": "Sixty years, said plainly.", "text": "Since 1964 and your commercial and access control work move from the About page to the first screen." }
+  ]
+}

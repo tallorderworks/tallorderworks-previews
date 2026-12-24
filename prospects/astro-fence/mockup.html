@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astro Fence Co.</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'IBM Plex Sans',sans-serif;background:#0d0d0d;color:#fff;line-height:1.5}
+h1,h2,h3,.big{font-family:'Archivo Black',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;background:#fff;color:#0d0d0d}
+header img{height:42px;width:auto;display:block}
+.call{display:inline-flex;align-items:center;gap:8px;background:#1f5fe0;color:#fff;font-weight:600;padding:10px 16px;border-radius:4px;white-space:nowrap;font-family:'IBM Plex Sans',sans-serif}
+.hero{position:relative;padding:44px 20px 40px;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;background:#0d0d0d}
+.hero .photo{position:absolute;inset:0;background:url(img/texas-childrens.jpg) center/cover no-repeat;opacity:.45}
+.hero>*:not(.photo){position:relative}
+.since{display:inline-block;border:2px solid #fff;padding:4px 10px;font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.08em;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,9vw,92px);line-height:.95;margin-bottom:18px}
+.hero h1 span{color:#4d8bff}
+.hero p{font-size:18px;max-width:560px;margin-bottom:26px;color:#e8e8e8}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:15px 22px;font-weight:600;border-radius:4px;font-size:17px}
+.btn.primary{background:#1f5fe0;color:#fff}
+.btn.ghost{background:#fff;color:#0d0d0d}
+.marquee{background:#1f5fe0;color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:'Archivo Black',sans-serif;font-size:18px;text-transform:uppercase}
+.marquee div{display:inline-block;padding-left:20px}
+.rows{background:#fff;color:#0d0d0d}
+.row{display:grid;grid-template-columns:1fr;gap:16px;padding:34px 20px;border-bottom:3px solid #0d0d0d}
+.row h2{font-size:clamp(28px,6vw,54px);line-height:1}
+.row p{font-size:17px;max-width:620px}
+.row img{width:100%;height:220px;object-fit:cover;display:block}
+.row .link{font-weight:600;color:#1f5fe0}
+.cta{padding:40px 20px;text-align:left;background:#0d0d0d}
+.cta h2{font-size:clamp(30px,7vw,60px);margin-bottom:14px}
+.cta p{margin-bottom:22px;color:#ddd}
+footer{padding:24px 20px;background:#fff;color:#0d0d0d;font-size:15px}
+@media(min-width:900px){
+ header{padding:18px 48px}
+ .hero{padding:80px 48px 70px;min-height:640px}
+ .row{grid-template-columns:1.1fr 1fr;align-items:center;padding:56px 48px}
+ .row img{height:320px}
+ .cta,footer{padding-left:48px;padding-right:48px}
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.png" alt="Astro Fence">
+  <a class="call" href="tel:7138695111">Call 713.869.5111</a>
+</header>
+<section class="hero">
+  <div class="photo" role="img" aria-label="Ornamental iron fence at Texas Children's Hospital West Campus"></div>
+  <div class="since">Since 1964</div>
+  <h1>Commercial fence, gates <span>and access control.</span></h1>
+  <p>Chain link, ornamental iron, aluminum, welded wire and gate operators, built and installed for Houston contractors.</p>
+  <div class="btns">
+    <a class="btn primary" href="#quote">Request a quote</a>
+    <a class="btn ghost" href="tel:7138695111">Call 713.869.5111</a>
+  </div>
+</section>
+<div class="marquee"><div>Chain link &nbsp;/&nbsp; Ornamental iron &nbsp;/&nbsp; Aluminum &nbsp;/&nbsp; Welded wire &nbsp;/&nbsp; Louvered screens &nbsp;/&nbsp; Gate operators</div></div>
+<section class="rows">
+  <div class="row">
+    <div>
+      <h2>Commercial fencing</h2>
+      <p>Commercial and industrial fencing is our specialty, from vegetation screens to steel fence and gates, for builders like Gilbane, JE Dunn and Balfour Beatty.</p>
+    </div>
+    <img src="img/steel-gates.jpg" alt="Steel fence and gates by Astro Fence">
+  </div>
+  <div class="row">
+    <div>
+      <h2>Access control and operators</h2>
+      <p>Gate operators from Elite, DoorKing and HySecurity, with telephone systems, card readers or transmitters. No job is too small or too big.</p>
+      <p class="link"><a href="#quote">Ask about a gate operator</a></p>
+    </div>
+  </div>
+</section>
+<section class="cta" id="quote">
+  <h2>Bidding a project?</h2>
+  <p>Send us the plans or call the office.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:paul@astrofence.com">Request a quote</a>
+    <a class="btn ghost" href="tel:7138695111">Call 713.869.5111</a>
+  </div>
+</section>
+<footer>Astro Fence Co. &nbsp;·&nbsp; Houston, Texas &nbsp;·&nbsp; 713.869.5111</footer>
+</body>
+</html>
