@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All About Pools | Pool building, service and repair in Dickinson, TX</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:'DM Sans',sans-serif;color:#13232d;background:#fff;line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;font-family:'DM Sans',sans-serif;border:0;cursor:pointer}
+.btnMain{background:#f2b544;color:#13232d}
+.btnGhost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btnDark{background:#0e3446;color:#fff}
+
+/* header */
+.top{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.brand{font-family:'DM Serif Display',serif;font-size:28px;letter-spacing:.2px}
+.brand small{display:block;font-family:'DM Sans',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+.nav{display:flex;gap:28px;align-items:center;font-weight:500;font-size:15px}
+.nav .call{background:#f2b544;color:#13232d;padding:10px 18px;border-radius:999px;font-weight:700}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;background:#0e3446}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,42,.55) 0%,rgba(8,30,42,.15) 40%,rgba(8,30,42,.78) 100%)}
+.heroText{position:relative;z-index:2;padding:0 24px 80px;max-width:1200px;margin:0 auto;width:100%}
+.hero h1{font-size:76px;max-width:760px}
+.hero h1 em{font-style:italic;color:#f2b544}
+.hero p{font-size:20px;max-width:560px;margin:18px 0 30px;opacity:.95}
+.heroBtns{display:flex;gap:14px;flex-wrap:wrap}
+
+/* credential strip */
+.strip{background:#0e3446;color:#dceef4}
+.strip .wrap{display:flex;justify-content:space-between;gap:24px;padding:22px 24px;flex-wrap:wrap;font-size:15px}
+.strip b{color:#fff;font-weight:700}
+
+/* gallery */
+.sec{padding:96px 0}
+.eyebrow{font-size:13px;letter-spacing:2.4px;text-transform:uppercase;color:#1b8aa3;font-weight:700;margin-bottom:12px}
+.sec h2{font-size:52px;max-width:720px}
+.lead{font-size:19px;color:#3d5561;max-width:620px;margin-top:16px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:220px;gap:14px;margin-top:48px}
+.gal figure{position:relative;overflow:hidden;border-radius:6px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:14px;font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.g1{grid-column:span 4;grid-row:span 2}
+.g2{grid-column:span 2;grid-row:span 1}
+.g3{grid-column:span 2;grid-row:span 1}
+.g4{grid-column:span 2}
+.g5{grid-column:span 2}
+.g6{grid-column:span 2}
+
+/* services */
+.svc{background:#f4f8f9}
+.svcGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.card{background:#fff;border-radius:8px;padding:28px 24px;border:1px solid #e1ebee}
+.card h3{font-size:26px;margin-bottom:10px}
+.card p{color:#3d5561;font-size:16px}
+.brands{margin-top:36px;font-size:15px;color:#3d5561}
+.brands b{color:#13232d}
+
+/* team */
+.team{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.team img{border-radius:8px;width:100%;height:520px;object-fit:cover}
+.person{margin-top:26px;padding-top:22px;border-top:1px solid #e1ebee}
+.person h3{font-size:26px}
+.person span{font-size:14px;color:#1b8aa3;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.person p{color:#3d5561;margin-top:6px}
+
+/* quote */
+.quote{position:relative;color:#fff;text-align:center;padding:120px 24px;background:#0e3446}
+.quote img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.quote blockquote{position:relative;font-family:'DM Serif Display',serif;font-size:42px;max-width:900px;margin:0 auto;line-height:1.25}
+.quote cite{position:relative;display:block;margin-top:20px;font-style:normal;font-size:15px;letter-spacing:2px;text-transform:uppercase;opacity:.85}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.info p{margin-top:14px;color:#3d5561}
+.info .big{font-family:'DM Serif Display',serif;font-size:40px;color:#13232d;display:block;margin-top:24px}
+.form{background:#f4f8f9;border-radius:10px;padding:34px;border:1px solid #e1ebee}
+.form label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
+.form input,.form select,.form textarea{width:100%;padding:13px 14px;border:1px solid #c9d8dd;border-radius:6px;font-family:'DM Sans',sans-serif;font-size:16px;background:#fff}
+.form textarea{height:96px;resize:vertical}
+.form .btn{margin-top:20px;width:100%}
+
+footer{background:#0b2633;color:#b9d2db;padding:56px 0 90px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h4{font-family:'DM Serif Display',serif;font-weight:400;color:#fff;font-size:24px;margin-bottom:10px}
+footer a{color:#fff}
+
+.callbar{display:none}
+
+@media (max-width:900px){
+  .nav a:not(.call){display:none}
+  .hero{min-height:86vh}
+  .hero h1{font-size:46px}
+  .hero p{font-size:18px}
+  .heroText{padding-bottom:56px}
+  .sec{padding:64px 0}
+  .sec h2{font-size:36px}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px;margin-top:32px}
+  .g1{grid-column:span 2;grid-row:span 2}
+  .g2,.g3,.g4,.g5,.g6{grid-column:span 1;grid-row:span 1}
+  .g6{grid-column:span 2}
+  .svcGrid{grid-template-columns:1fr;gap:14px}
+  .team,.contact{grid-template-columns:1fr;gap:36px}
+  .team img{height:300px}
+  .quote{padding:80px 22px}
+  .quote blockquote{font-size:28px}
+  .strip .wrap{flex-direction:column;gap:8px}
+  footer .wrap{grid-template-columns:1fr}
+  .brand{font-size:24px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0e3446;padding:10px 12px;gap:10px;box-shadow:0 -4px 16px rgba(0,0,0,.18)}
+  .callbar a{flex:1;text-align:center;padding:13px 8px;border-radius:999px;font-weight:700;font-size:15px}
+  .callbar .c1{background:#f2b544;color:#13232d}
+  .callbar .c2{background:#fff;color:#0e3446}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">All About Pools<small>We are all about you</small></a>
+    <nav class="nav">
+      <a href="#work">Our Pools</a>
+      <a href="#services">Services</a>
+      <a href="#team">About Us</a>
+      <a href="#quote">Free Estimate</a>
+      <a class="call" href="tel:+12817249178">281 724 9178</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="img/spa-palms.jpg" alt="A tiled raised spa spilling into a pool under palm trees">
+  <div class="heroText">
+    <h1>Pools built, cleaned and repaired <em>right</em>, across the Houston Galveston area.</h1>
+    <p>New pools designed in 3D, remodels, weekly service and equipment repair, all from one local team in Dickinson.</p>
+    <div class="heroBtns">
+      <a class="btn btnMain" href="#quote">Request a free estimate</a>
+      <a class="btn btnGhost" href="tel:+12817249178">Call 281 724 9178</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><b>APSP Certified Building Professional</b> on staff</span>
+    <span><b>3D pool design</b> with Pool Studio</span>
+    <span><b>Over 20 years</b> of combined pool experience</span>
+    <span><b>Weekly service</b>, repairs and remodels</span>
+  </div>
+</div>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Our latest work</div>
+    <h2>Backyards our customers get to come home to.</h2>
+    <p class="lead">Tiled spas, travertine decks, stone water walls and full backyard pools. A few examples of our latest work.</p>
+    <div class="gal">
+      <figure class="g1"><img src="img/pool-and-spa.jpg" alt="Pool with a stone spa and paver deck"><figcaption>Pool and spa with a stone spillover</figcaption></figure>
+      <figure class="g2"><img src="img/travertine-spa.jpg" alt="Travertine spa set into a pool"><figcaption>Travertine spa and steps</figcaption></figure>
+      <figure class="g3"><img src="img/raised-spa.jpg" alt="Raised stone spa"><figcaption>Raised stone spa</figcaption></figure>
+      <figure class="g4"><img src="img/water-wall.jpg" alt="Stone water wall feeding a pool"><figcaption>Stone water wall</figcaption></figure>
+      <figure class="g5"><img src="img/backyard-pool.jpg" alt="Freeform pool with a paver deck"><figcaption>Freeform pool and pavers</figcaption></figure>
+      <figure class="g6"><img src="img/spa-palms.jpg" alt="Mosaic tiled spa with palms"><figcaption>Mosaic tile spa</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec svc" id="services">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>One call for everything water related.</h2>
+    <div class="svcGrid">
+      <div class="card"><h3>New pools</h3><p>Designed in 3D with Pool Studio so you see it before we dig, then built from design to completion.</p></div>
+      <div class="card"><h3>Remodels</h3><p>Tile, coping, plaster, plumbing, electrical and structural repairs for the pool you already have.</p></div>
+      <div class="card"><h3>Weekly service</h3><p>Full service cleaning or chemical only, on traditional chlorine or salt systems.</p></div>
+      <div class="card"><h3>Repairs</h3><p>Pumps, motors, filters, heaters of all makes, leak detection, automation and controls.</p></div>
+    </div>
+    <p class="brands">Also: green to clean, algae and stain removal, acid washes, start ups, storm clean ups and one time cleans. We work on <b>Pentair</b>, <b>Jandy</b> and <b>Hayward</b> equipment.</p>
+  </div>
+</section>
+
+<section class="sec" id="team">
+  <div class="wrap team">
+    <img src="img/water-wall.jpg" alt="A finished pool with a stone water feature">
+    <div>
+      <div class="eyebrow">Who you will work with</div>
+      <h2>Honest work, fair pricing and a personal touch.</h2>
+      <div class="person">
+        <span>CBP, Certified Building Professional</span>
+        <h3>Karl M. Priebe</h3>
+        <p>Came to pools after a 20 year career as an Army officer and helicopter pilot, and earned the APSP Certified Building Professional credential.</p>
+      </div>
+      <div class="person">
+        <span>Pool construction and service</span>
+        <h3>Wes Loftis</h3>
+        <p>A home building background and certifications in every phase of pool maintenance and construction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <img src="img/travertine-spa.jpg" alt="">
+  <blockquote>&ldquo;All About Pools is the best place in town for customer service. We were very happy with the results.&rdquo;</blockquote>
+  <cite>A customer of All About Pools</cite>
+</section>
+
+<section class="sec" id="quote">
+  <div class="wrap contact">
+    <div class="info">
+      <div class="eyebrow">Free estimate</div>
+      <h2>Tell us about your pool.</h2>
+      <p>New build, remodel, weekly service or a repair. Send a few details and we will be in touch quickly, or just call.</p>
+      <a class="big" href="tel:+12817249178">281 724 9178</a>
+      <p>1314 FM 646 West, Suite 6<br>Dickinson, TX 77539</p>
+      <p>Pritis1@comcast.net</p>
+    </div>
+    <form class="form" onsubmit="return false">
+      <label for="n">Your name</label><input id="n" type="text">
+      <label for="p">Phone</label><input id="p" type="tel">
+      <label for="t">What do you need?</label>
+      <select id="t"><option>A new pool</option><option>A remodel</option><option>Weekly service</option><option>A repair</option><option>Something else</option></select>
+      <label for="m">Anything we should know?</label><textarea id="m"></textarea>
+      <button class="btn btnDark" type="submit">Request my free estimate</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>All About Pools</h4><p>Pool construction, remodeling, weekly service and repair for homeowners and communities across the Houston Galveston area.</p></div>
+    <div><h4>Visit</h4><p>1314 FM 646 West, Suite 6<br>Dickinson, TX 77539</p></div>
+    <div><h4>Call</h4><p><a href="tel:+12817249178">281 724 9178</a><br>Pritis1@comcast.net</p></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="c1" href="tel:+12817249178">Call now</a>
+  <a class="c2" href="#quote">Free estimate</a>
+</div>
+
+</body>
+</html>

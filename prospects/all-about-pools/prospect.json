@@ -1,0 +1,30 @@
+{
+  "business": "All About Pools",
+  "type": "mockup",
+  "published": true,
+  "site_url": "http://www.allaboutpoolstx.net/",
+  "domain": "allaboutpoolstx.net",
+  "sources_phrase": "allaboutpoolstx.net",
+  "images": {
+    "spa-palms.jpg": "http://www.allaboutpoolstx.net/DSC00051.JPG",
+    "travertine-spa.jpg": "http://www.allaboutpoolstx.net/DSC00057.JPG",
+    "backyard-pool.jpg": "http://www.allaboutpoolstx.net/DSC01393.JPG",
+    "raised-spa.jpg": "http://www.allaboutpoolstx.net/DSC01396.JPG",
+    "water-wall.jpg": "http://www.allaboutpoolstx.net/DSC01397.JPG",
+    "pool-and-spa.jpg": "http://www.allaboutpoolstx.net/DSC01398.JPG"
+  },
+  "changes": [
+    {
+      "title": "Call or ask for a quote from any phone.",
+      "text": "Today the phone number on the homepage can't be tapped to call. The concept puts a tap to call button and a short quote request in the first screen, so a homeowner can reach you in one step."
+    },
+    {
+      "title": "Your finished pools lead the page.",
+      "text": "Six of your best pools and spas sit on the Photo Gallery page. The concept opens with them, so a homeowner sees your work before reading a word."
+    },
+    {
+      "title": "Built for phones, and current.",
+      "text": "The Homestead site shows a shrunken desktop page on phones and still reads 2011 at the bottom. The concept fits every screen and keeps your services, team and CBP credential easy to find."
+    }
+  ]
+}
